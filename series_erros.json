@@ -263,54 +263,102 @@
       "url": "https://viniseries3.blogspot.com",
       "posts": 1187,
       "completo": true
+    },
+    {
+      "quando": "2026-12-29T21:33:06+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T21:33:06+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "href": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e07_0964997324.html",
+      "temp_href": 5,
+      "ep_href": 7,
+      "temp_titulo": 5,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-29T21:33:06+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "href": "https://viniraveon.blogspot.com/2026/05/inix-big-bang-teoria-tp5e25.html",
+      "temp_href": 5,
+      "ep_href": 25,
+      "temp_titulo": 5,
+      "ep_titulo": 24
+    },
+    {
+      "quando": "2026-12-29T21:33:22+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T21:35:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "serie": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html"
+    },
+    {
+      "quando": "2026-12-29T21:35:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
+      "seguidos": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 40,
-      "ok": 40,
-      "429": 0,
+      "requisicoes": 73,
+      "ok": 66,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
+      "proxy_fallback": 1,
       "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 31,
+      "skip_perfeito": 87,
       "feed_hit": 0,
-      "http_necessario": 0,
+      "http_necessario": 1,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 31,
+      "episodios_tp_encontrados": 231,
+      "proxy_validados": 109,
       "robo": "series",
-      "quando": "2026-12-29T21:14:14+00:00",
-      "duracao_min": 18.6
+      "quando": "2026-12-29T21:43:41+00:00",
+      "duracao_min": 28.0
     },
     "acumulado": {
-      "requisicoes": 1267,
-      "ok": 1262,
-      "429": 3,
+      "requisicoes": 1340,
+      "ok": 1328,
+      "429": 4,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 3,
+      "falhas_definitivas": 4,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 3,
+      "proxy_fallback": 4,
       "proxy_hit": 3,
-      "proxmint_listas": 9,
+      "proxmint_listas": 13,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 328,
+      "skip_perfeito": 415,
       "feed_hit": 0,
-      "http_necessario": 6,
+      "http_necessario": 7,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 321,
-      "proxy_validados": 153
+      "episodios_tp_encontrados": 552,
+      "proxy_validados": 262
     }
   }
 }
