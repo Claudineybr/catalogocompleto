@@ -344,12 +344,63 @@
       "url": "https://viniraveon.blogspot.com",
       "posts": 4965,
       "completo": true
+    },
+    {
+      "quando": "2026-12-29T22:59:15+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T23:05:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-29T23:05:58+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e11_23.html",
+      "temp_href": 4,
+      "ep_href": 11,
+      "temp_titulo": 1,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-29T23:05:58+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e12_23.html",
+      "temp_href": 4,
+      "ep_href": 12,
+      "temp_titulo": 1,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-29T23:05:58+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e13_23.html",
+      "temp_href": 4,
+      "ep_href": 13,
+      "temp_titulo": 1,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2026-12-29T23:07:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 67,
-      "ok": 67,
+      "requisicoes": 92,
+      "ok": 92,
       "429": 0,
       "5xx": 0,
       "retries": 0,
@@ -362,18 +413,18 @@
       "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 23,
+      "skip_perfeito": 76,
       "feed_hit": 0,
       "http_necessario": 1,
       "playwright_skip": 1,
-      "episodios_tp_encontrados": 13,
+      "episodios_tp_encontrados": 76,
       "robo": "series",
-      "quando": "2026-12-29T22:37:10+00:00",
-      "duracao_min": 25.6
+      "quando": "2026-12-29T23:10:12+00:00",
+      "duracao_min": 31.5
     },
     "acumulado": {
-      "requisicoes": 1474,
-      "ok": 1462,
+      "requisicoes": 1566,
+      "ok": 1554,
       "429": 4,
       "5xx": 0,
       "retries": 0,
@@ -386,11 +437,11 @@
       "proxmint_listas": 13,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 668,
+      "skip_perfeito": 744,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 796,
+      "http_necessario": 10,
+      "playwright_skip": 3,
+      "episodios_tp_encontrados": 872,
       "proxy_validados": 262
     }
   }
