@@ -202,12 +202,12 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-29T15:42:22+00:00",
-      "duracao_min": 16.6
+      "quando": "2026-12-29T16:00:39+00:00",
+      "duracao_min": 16.7
     },
     "acumulado": {
-      "requisicoes": 567,
-      "ok": 563,
+      "requisicoes": 599,
+      "ok": 595,
       "429": 2,
       "5xx": 0,
       "retries": 0,
