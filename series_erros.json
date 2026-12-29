@@ -249,6 +249,13 @@
       "url": "https://vini7xgseries2.blogspot.com",
       "posts": 2443,
       "completo": true
+    },
+    {
+      "quando": "2026-12-29T20:34:42+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
     }
   ],
   "metricas": {
@@ -267,18 +274,18 @@
       "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 18,
+      "skip_perfeito": 34,
       "feed_hit": 0,
       "http_necessario": 0,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 18,
+      "episodios_tp_encontrados": 34,
       "robo": "series",
-      "quando": "2026-12-29T20:14:26+00:00",
-      "duracao_min": 20.7
+      "quando": "2026-12-29T20:36:11+00:00",
+      "duracao_min": 20.6
     },
     "acumulado": {
-      "requisicoes": 1146,
-      "ok": 1141,
+      "requisicoes": 1195,
+      "ok": 1190,
       "429": 3,
       "5xx": 0,
       "retries": 0,
@@ -291,11 +298,11 @@
       "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 263,
+      "skip_perfeito": 297,
       "feed_hit": 0,
       "http_necessario": 6,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 256,
+      "episodios_tp_encontrados": 290,
       "proxy_validados": 153
     }
   }
