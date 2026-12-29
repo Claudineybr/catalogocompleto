@@ -178,22 +178,30 @@
       "url": "https://viniraveon.blogspot.com",
       "posts": 4965,
       "completo": true
+    },
+    {
+      "quando": "2026-12-29T16:32:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/07/inix-elize-sombras-de-uma-mulher-2026.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 32,
-      "ok": 32,
-      "429": 0,
+      "requisicoes": 34,
+      "ok": 33,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -201,23 +209,24 @@
       "http_necessario": 0,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
+      "proxy_validados": 79,
       "robo": "series",
-      "quando": "2026-12-29T16:18:52+00:00",
-      "duracao_min": 16.9
+      "quando": "2026-12-29T16:38:30+00:00",
+      "duracao_min": 18.3
     },
     "acumulado": {
-      "requisicoes": 631,
-      "ok": 627,
-      "429": 2,
+      "requisicoes": 665,
+      "ok": 660,
+      "429": 3,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 3,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 5,
+      "proxy_fallback": 3,
+      "proxy_hit": 3,
+      "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 107,
@@ -225,7 +234,7 @@
       "http_necessario": 6,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 108,
-      "proxy_validados": 74
+      "proxy_validados": 153
     }
   }
 }
