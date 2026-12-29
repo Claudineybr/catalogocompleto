@@ -112,6 +112,7 @@ jobs:
           INTERVALO_MIN_SEG: '15'
           DELAY_ENTRE_SEG: '20'
           DELAY_JITTER_SEG: '5'
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           cat > /tmp/mega_filmes.py << 'PYEOF'
           import requests, sys, os, json, time, re, random, datetime, email.utils
@@ -954,8 +955,88 @@ jobs:
           """
 
 
+          TMDB_KEY = (os.environ.get("TMDB_API_KEY") or "").strip()
+          _TMDB_CACHE = {}
+          _TMDB_ULTIMO = [0.0]
+
+
+          def _tmdb_norm(s):
+              s = unicodedata.normalize("NFKD", str(s or ""))
+              s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+              s = re.sub(r"&", " e ", s)
+              return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+          def _tmdb_busca(tipo, query, ano=""):
+              if not TMDB_KEY or not query:
+                  return []
+              chave = (tipo, query, ano)
+              if chave in _TMDB_CACHE:
+                  return _TMDB_CACHE[chave]
+              espera = 0.26 - (time.time() - _TMDB_ULTIMO[0])
+              if espera > 0:
+                  time.sleep(espera)
+              _TMDB_ULTIMO[0] = time.time()
+              params = {"api_key": TMDB_KEY, "language": "pt-BR", "query": query, "include_adult": "false"}
+              if ano:
+                  params["year" if tipo == "movie" else "first_air_date_year"] = ano
+              try:
+                  r = requests.get(f"https://api.themoviedb.org/3/search/{tipo}", params=params, timeout=15)
+                  res = r.json().get("results", []) if r.status_code == 200 else []
+              except Exception:
+                  res = []
+              _TMDB_CACHE[chave] = res
+              return res
+
+
+          def _tmdb_poster(tipo, titulo, ano=""):
+              alvo = _tmdb_norm(titulo)
+              if not alvo or not TMDB_KEY:
+                  return None
+              if tipo == "movie" and not ano:
+                  return None      # filme sem ano: não arrisca capa de outro filme
+              from difflib import SequenceMatcher
+              res = _tmdb_busca(tipo, titulo, ano) or (_tmdb_busca(tipo, titulo, "") if ano else [])
+              melhor, nota = None, 0.0
+              for r in res:
+                  data = str(r.get("release_date") or r.get("first_air_date") or "")
+                  ano_r = data[:4]
+                  if ano and ano_r.isdigit() and abs(int(ano_r) - int(ano)) > 1:
+                      continue
+                  nomes = [r.get("title") or r.get("name") or "", r.get("original_title") or r.get("original_name") or ""]
+                  p = max(SequenceMatcher(None, alvo, _tmdb_norm(n)).ratio() for n in nomes if n)
+                  if ano and ano_r == ano:
+                      p += 0.02
+                  if p > nota:
+                      melhor, nota = r, p
+              if melhor and nota >= 0.9 and melhor.get("poster_path"):
+                  return "https://image.tmdb.org/t/p/original" + melhor["poster_path"]
+              return None
+
+
+          def capa_tmdb(nome_json, serie=False):
+              n = tirar_lixo_do_site(str(nome_json or ""))
+              n = re.sub(r"\s*-\s*🍿?\s*Clau\s*$", "", n).strip()
+              if serie:
+                  n = re.split(r"\s+-\s+T\d+E\d+\b", n, flags=re.I)[0].strip(" -–—")
+              ano = ""
+              m = re.search(r"\s*[\(\[]\s*((?:19|20)\d{2})\s*[\)\]]", n)
+              if m:
+                  ano = m.group(1)
+                  n = (n[:m.start()] + n[m.end():]).strip(" -–—")
+              elif serie:
+                  m = re.search(r"\s+((?:19|20)\d{2})\s*$", n)
+                  if m:
+                      ano = m.group(1)
+                      n = n[:m.start()].strip(" -–—")
+              if len(n) < 2:
+                  return None
+              return _tmdb_poster("tv" if serie else "movie", n, ano)
+
+
           def montar_html(arquivo, nome_json, link, capa):
               nome_json = tirar_lixo_do_site(nome_json)
+              capa = capa_tmdb(nome_json) or capa
               dados = {
                   "@context": "https://schema.org", "@type": "VideoObject",
                   "supportPlatform": ["https://schema.org/IOSPlatform", "https://schema.org/AndroidPlatform"],
