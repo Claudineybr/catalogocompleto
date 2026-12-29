@@ -256,12 +256,19 @@
       "url": "https://vini7xgseries2.blogspot.com",
       "posts": 2443,
       "completo": true
+    },
+    {
+      "quando": "2026-12-29T21:13:06+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 32,
-      "ok": 32,
+      "requisicoes": 40,
+      "ok": 40,
       "429": 0,
       "5xx": 0,
       "retries": 0,
@@ -274,18 +281,18 @@
       "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 31,
       "feed_hit": 0,
       "http_necessario": 0,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
+      "episodios_tp_encontrados": 31,
       "robo": "series",
-      "quando": "2026-12-29T20:54:23+00:00",
-      "duracao_min": 16.9
+      "quando": "2026-12-29T21:14:14+00:00",
+      "duracao_min": 18.6
     },
     "acumulado": {
-      "requisicoes": 1227,
-      "ok": 1222,
+      "requisicoes": 1267,
+      "ok": 1262,
       "429": 3,
       "5xx": 0,
       "retries": 0,
@@ -298,11 +305,11 @@
       "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 297,
+      "skip_perfeito": 328,
       "feed_hit": 0,
       "http_necessario": 6,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 290,
+      "episodios_tp_encontrados": 321,
       "proxy_validados": 153
     }
   }
