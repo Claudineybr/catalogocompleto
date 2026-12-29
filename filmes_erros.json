@@ -1480,55 +1480,143 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:53:19+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/chapolin-colorado-1973.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:54:57+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-risco-maximo-2017.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:55:54+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-drake-e-josh.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:56:52+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-negociadora-2020.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:57:23+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-scooby-doo-misterio-sa.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T17:59:08+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-army-of-dead-invasao-em-las-vegas.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T18:00:05+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-mentalista.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T18:02:20+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-castlevania.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T18:03:17+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-domo.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T18:04:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-filho-do-batman-2014.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T18:05:10+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-historias-assustadoras-para-contar.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 83,
-      "ok": 66,
-      "429": 14,
+      "requisicoes": 66,
+      "ok": 55,
+      "429": 11,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 14,
+      "falhas_definitivas": 11,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 14,
-      "proxy_hit": 14,
-      "pausas_evitadas": 97,
-      "http_realizados": 2,
-      "playwright_skip": 34,
-      "proxmint_listas": 23,
+      "proxy_fallback": 11,
+      "proxy_hit": 11,
+      "pausas_evitadas": 98,
+      "http_realizados": 1,
+      "playwright_skip": 23,
+      "proxmint_listas": 17,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 213,
+      "proxy_validados": 184,
       "robo": "filmes",
-      "quando": "2026-12-29T17:41:06+00:00",
-      "duracao_min": 27.8
+      "quando": "2026-12-29T18:05:12+00:00",
+      "duracao_min": 21.1
     },
     "acumulado": {
-      "requisicoes": 2199,
-      "ok": 1971,
-      "429": 185,
+      "requisicoes": 2265,
+      "ok": 2026,
+      "429": 196,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 185,
+      "falhas_definitivas": 196,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 185,
-      "proxy_hit": 185,
-      "pausas_evitadas": 4251,
-      "http_realizados": 107,
-      "playwright_skip": 526,
-      "proxmint_listas": 353,
+      "proxy_fallback": 196,
+      "proxy_hit": 196,
+      "pausas_evitadas": 4349,
+      "http_realizados": 108,
+      "playwright_skip": 549,
+      "proxmint_listas": 370,
       "link_em_a_href": 17,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
-      "proxy_validados": 3736
+      "proxy_validados": 3920
     }
   }
 }
