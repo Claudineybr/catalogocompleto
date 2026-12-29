@@ -288,12 +288,36 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:21:36+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-quebrando-regras-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:24:22+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-crise-de-identidade-2023.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:28:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-chespirito-sem-querer-querendo-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 45,
-      "ok": 42,
+      "requisicoes": 53,
+      "ok": 48,
       "429": 3,
       "5xx": 0,
       "retries": 0,
@@ -303,40 +327,40 @@
       "conflitos": 0,
       "proxy_fallback": 3,
       "proxy_hit": 3,
-      "pausas_evitadas": 94,
-      "http_realizados": 5,
-      "playwright_skip": 8,
-      "proxmint_listas": 6,
-      "link_em_a_href": 1,
+      "pausas_evitadas": 90,
+      "http_realizados": 9,
+      "playwright_skip": 16,
+      "proxmint_listas": 9,
+      "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 1,
+      "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 76,
+      "proxy_validados": 149,
       "robo": "filmes",
-      "quando": "2026-12-29T11:11:15+00:00",
-      "duracao_min": 13.8
+      "quando": "2026-12-29T11:30:30+00:00",
+      "duracao_min": 18.1
     },
     "acumulado": {
-      "requisicoes": 1111,
-      "ok": 1060,
-      "429": 36,
+      "requisicoes": 1164,
+      "ok": 1108,
+      "429": 39,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 36,
+      "falhas_definitivas": 39,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 36,
-      "proxy_hit": 36,
-      "pausas_evitadas": 2848,
-      "http_realizados": 23,
-      "playwright_skip": 97,
-      "proxmint_listas": 93,
+      "proxy_fallback": 39,
+      "proxy_hit": 39,
+      "pausas_evitadas": 2938,
+      "http_realizados": 32,
+      "playwright_skip": 113,
+      "proxmint_listas": 102,
       "link_em_a_href": 16,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
-      "proxy_validados": 1310
+      "proxy_validados": 1459
     }
   }
 }
