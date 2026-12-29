@@ -264,12 +264,36 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:05:49+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-saga-crepusculo-amanhecer-parte-2.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:07:31+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-nossos-tempos-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-29T11:10:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-doente-de-amor-2025.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 43,
-      "ok": 39,
+      "requisicoes": 45,
+      "ok": 42,
       "429": 3,
       "5xx": 0,
       "retries": 0,
@@ -279,40 +303,40 @@
       "conflitos": 0,
       "proxy_fallback": 3,
       "proxy_hit": 3,
-      "pausas_evitadas": 98,
-      "http_realizados": 1,
-      "playwright_skip": 7,
+      "pausas_evitadas": 94,
+      "http_realizados": 5,
+      "playwright_skip": 8,
       "proxmint_listas": 6,
       "link_em_a_href": 1,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 0,
+      "multifilme_paginas": 1,
       "multifilme_arquivos": 0,
-      "proxy_validados": 68,
+      "proxy_validados": 76,
       "robo": "filmes",
-      "quando": "2026-12-29T10:56:09+00:00",
-      "duracao_min": 13.3
+      "quando": "2026-12-29T11:11:15+00:00",
+      "duracao_min": 13.8
     },
     "acumulado": {
-      "requisicoes": 1066,
-      "ok": 1018,
-      "429": 33,
+      "requisicoes": 1111,
+      "ok": 1060,
+      "429": 36,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 33,
+      "falhas_definitivas": 36,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 33,
-      "proxy_hit": 33,
-      "pausas_evitadas": 2754,
-      "http_realizados": 18,
-      "playwright_skip": 89,
-      "proxmint_listas": 87,
-      "link_em_a_href": 15,
+      "proxy_fallback": 36,
+      "proxy_hit": 36,
+      "pausas_evitadas": 2848,
+      "http_realizados": 23,
+      "playwright_skip": 97,
+      "proxmint_listas": 93,
+      "link_em_a_href": 16,
       "link_convertido_w2embed": 0,
-      "multifilme_paginas": 1,
+      "multifilme_paginas": 2,
       "multifilme_arquivos": 0,
-      "proxy_validados": 1234
+      "proxy_validados": 1310
     }
   }
 }
