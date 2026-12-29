@@ -1031,7 +1031,56 @@ jobs:
               return None
 
 
-          def capa_tmdb(nome_json, serie=False):
+          def _tmdb_por_link(link, serie=False):
+              """Capa pelo ID que vem no link do vídeo: IMDb (tt1234567) ou TMDB (/movie/123, /tv/123, /SHD2/1402/)."""
+              if not TMDB_KEY or not isinstance(link, str):
+                  return None
+              imdb = re.search(r"(?<![a-z])tt(\d{5,10})(?![0-9])", link, re.I)
+              if imdb:
+                  chave = ("find", imdb.group(1))
+                  if chave not in _TMDB_CACHE:
+                      espera = 0.26 - (time.time() - _TMDB_ULTIMO[0])
+                      if espera > 0:
+                          time.sleep(espera)
+                      _TMDB_ULTIMO[0] = time.time()
+                      try:
+                          r = requests.get(f"https://api.themoviedb.org/3/find/tt{imdb.group(1)}",
+                                           params={"api_key": TMDB_KEY, "language": "pt-BR", "external_source": "imdb_id"}, timeout=15)
+                          _TMDB_CACHE[chave] = r.json() if r.status_code == 200 else {}
+                      except Exception:
+                          _TMDB_CACHE[chave] = {}
+                  dados = _TMDB_CACHE[chave]
+                  for r in dados.get("tv_results" if serie else "movie_results", []) + dados.get("movie_results" if serie else "tv_results", []):
+                      if r.get("poster_path"):
+                          return "https://image.tmdb.org/t/p/original" + r["poster_path"]
+                  return None
+              tipo = "tv" if serie else "movie"
+              m = (re.search(r"/(?:SHD|FHD)\d+/(\d{2,})/", link, re.I)
+                   or re.search(r"/(?:movie|tv)/tmdb-?(\d{2,})", link, re.I)
+                   or re.search(r"/(?:movie|tv)/(\d{2,})(?:[/?]|$)", link, re.I)
+                   or re.search(r"[?&](?:tmdb|tmdb_id)=(\d{2,})", link, re.I))
+              if not m:
+                  return None
+              chave = (tipo, m.group(1))
+              if chave not in _TMDB_CACHE:
+                  espera = 0.26 - (time.time() - _TMDB_ULTIMO[0])
+                  if espera > 0:
+                      time.sleep(espera)
+                  _TMDB_ULTIMO[0] = time.time()
+                  try:
+                      r = requests.get(f"https://api.themoviedb.org/3/{tipo}/{m.group(1)}",
+                                       params={"api_key": TMDB_KEY, "language": "pt-BR"}, timeout=15)
+                      _TMDB_CACHE[chave] = r.json() if r.status_code == 200 else {}
+                  except Exception:
+                      _TMDB_CACHE[chave] = {}
+              poster = _TMDB_CACHE[chave].get("poster_path")
+              return "https://image.tmdb.org/t/p/original" + poster if poster else None
+
+
+          def capa_tmdb(nome_json, serie=False, link=""):
+              capa = _tmdb_por_link(link, serie)
+              if capa:
+                  return capa
               n = tirar_lixo_do_site(str(nome_json or ""))
               n = re.sub(r"\s*-\s*🍿?\s*Clau\s*$", "", n).strip()
               if serie:
@@ -1053,7 +1102,7 @@ jobs:
 
           def montar_html(arquivo, nome_json, link, capa):
               nome_json = tirar_lixo_do_site(nome_json)
-              capa = capa_tmdb(nome_json, serie=True) or capa
+              capa = capa_tmdb(nome_json, serie=True, link=link) or capa
               dados = {
                   "@context": "https://schema.org", "@type": "VideoObject",
                   "supportPlatform": ["https://schema.org/IOSPlatform", "https://schema.org/AndroidPlatform"],
