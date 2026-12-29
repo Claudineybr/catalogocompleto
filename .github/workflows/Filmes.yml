@@ -1060,8 +1060,54 @@ jobs:
               return "https://image.tmdb.org/t/p/original" + poster if poster else None
 
 
+          def _tmdb_por_nome_link(link, serie=False):
+              """Capa pelo nome/ano do arquivo que vem no link (ex.: Xeno.2025.1080p.mp4, MissaoExtrema2021.mp4)."""
+              if not TMDB_KEY or not isinstance(link, str):
+                  return None
+              import urllib.parse as _up
+              try:
+                  caminho = _up.unquote(_up.urlparse(link).path)
+              except Exception:
+                  return None
+              segs = [x for x in caminho.split("/") if x]
+              if not segs:
+                  return None
+              ultimo = segs[-1]
+              if re.fullmatch(r"(stream\.mp4|playlist\.m3u8|[0-9a-f-]{20,}(\.mp4)?|tt\d+\.mp4)", ultimo, re.I):
+                  partes = segs[:-1]
+              else:
+                  partes = segs
+              tags = r"^(1080p|720p|480p|2160p|4k|web|webrip|web-dl|bluray|brrip|hdrip|hdtv|camrip|cam|dual|dublado|legendado|nacional|x264|x265|h264|h265|hevc|aac|ac3|baixo|dub|\d\.\d)$"
+              vistos = set()
+              for seg in reversed(partes[-2:]):
+                  s = re.sub(r"\.(mp4|m3u8|mkv|avi)$", "", seg, flags=re.I)
+                  s = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", s)
+                  s = re.sub(r"-[0-9a-f]{8}$", "", s)
+                  s = re.sub(r"-(dublado|legendado).*$", "", s, flags=re.I)
+                  s = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", s)
+                  s = re.sub(r"(?<=[A-Za-z])(?=(?:19|20)\d{2}(?:\b|[^0-9]))", " ", s)
+                  toks = re.split(r"[.\s_\-]+", s)
+                  ano, ti = "", []
+                  for t in toks:
+                      if not ano and re.fullmatch(r"(?:19|20)\d{2}", t):
+                          ano = t
+                          continue
+                      if t and (not ti or not re.match(tags, t, re.I)):
+                          ti.append(t)
+                  titulo = " ".join(ti).strip()
+                  if len(titulo) < 2 or titulo.lower() in ("stream", "playlist", "video", "index", "master"):
+                      continue
+                  if not titulo or not ano or (titulo, ano) in vistos:
+                      continue
+                  vistos.add((titulo, ano))
+                  capa = _tmdb_poster("tv" if serie else "movie", titulo, ano)
+                  if capa:
+                      return capa
+              return None
+
+
           def capa_tmdb(nome_json, serie=False, link=""):
-              capa = _tmdb_por_link(link, serie)
+              capa = _tmdb_por_link(link, serie) or _tmdb_por_nome_link(link, serie)
               if capa:
                   return capa
               n = tirar_lixo_do_site(str(nome_json or ""))
