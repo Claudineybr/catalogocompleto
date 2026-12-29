@@ -182,8 +182,8 @@
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 33,
-      "ok": 33,
+      "requisicoes": 32,
+      "ok": 32,
       "429": 0,
       "5xx": 0,
       "retries": 0,
@@ -202,12 +202,12 @@
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
       "robo": "series",
-      "quando": "2026-12-29T15:00:40+00:00",
-      "duracao_min": 16.9
+      "quando": "2026-12-29T15:18:55+00:00",
+      "duracao_min": 16.6
     },
     "acumulado": {
-      "requisicoes": 503,
-      "ok": 499,
+      "requisicoes": 535,
+      "ok": 531,
       "429": 2,
       "5xx": 0,
       "retries": 0,
