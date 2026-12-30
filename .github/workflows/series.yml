@@ -62,15 +62,6 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Instalar dependências Python
-        run: |
-          pip install beautifulsoup4 requests proxmint
-
-      - name: Baixar repositório
-        uses: actions/checkout@v5
-        with:
-          fetch-depth: 1
-
       - name: Limpar arquivos de controle (Opcional)
         if: ${{ inputs.reprocessar_tudo == true || inputs.reprocessar_tudo == 'true' }}
         run: |
