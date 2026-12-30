@@ -693,55 +693,112 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T05:44:13+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:44:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
+      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp1e14.html",
+      "temp_href": 1,
+      "ep_href": 14,
+      "temp_titulo": 2,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-30T05:44:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-os-simpsons-1989.html",
+      "href": "https://viniraveon.blogspot.com/2026/02/inix-os-simpsons-tp3e04_19.html",
+      "temp_href": 3,
+      "ep_href": 4,
+      "temp_titulo": 3,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2026-12-30T05:49:44+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:50:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2026/02/inix-prisao-de-mulheres-tp1e35.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T05:55:10+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-coisa-1985.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T05:59:39+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 97,
-      "ok": 96,
-      "429": 1,
+      "requisicoes": 100,
+      "ok": 98,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "proxmint_listas": 4,
+      "proxy_fallback": 2,
+      "proxy_hit": 2,
+      "proxmint_listas": 5,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 84,
+      "skip_perfeito": 123,
       "feed_hit": 0,
-      "http_necessario": 1,
+      "http_necessario": 2,
       "playwright_skip": 1,
-      "episodios_tp_encontrados": 84,
+      "episodios_tp_encontrados": 124,
       "proxy_validados": 94,
       "robo": "series",
-      "quando": "2026-12-30T05:24:26+00:00",
-      "duracao_min": 33.6
+      "quando": "2026-12-30T05:59:54+00:00",
+      "duracao_min": 34.4
     },
     "acumulado": {
-      "requisicoes": 2524,
-      "ok": 2487,
-      "429": 13,
+      "requisicoes": 2624,
+      "ok": 2585,
+      "429": 15,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 13,
+      "falhas_definitivas": 15,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 13,
-      "proxy_hit": 9,
-      "proxmint_listas": 49,
+      "proxy_fallback": 15,
+      "proxy_hit": 11,
+      "proxmint_listas": 54,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1451,
+      "skip_perfeito": 1574,
       "feed_hit": 0,
-      "http_necessario": 18,
-      "playwright_skip": 8,
-      "episodios_tp_encontrados": 1468,
-      "proxy_validados": 1000
+      "http_necessario": 20,
+      "playwright_skip": 9,
+      "episodios_tp_encontrados": 1592,
+      "proxy_validados": 1094
     }
   }
 }
