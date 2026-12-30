@@ -1624,12 +1624,28 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T17:27:23+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/02/a-serie-velozes-e-furiosos.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T17:29:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2024/10/inix-minority-report-nova-lei.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 39,
-      "ok": 36,
+      "requisicoes": 36,
+      "ok": 34,
       "429": 2,
       "5xx": 0,
       "retries": 0,
@@ -1641,38 +1657,38 @@
       "proxy_hit": 2,
       "pausas_evitadas": 0,
       "http_realizados": 0,
-      "playwright_skip": 4,
+      "playwright_skip": 2,
       "proxmint_listas": 5,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
-      "proxy_validados": 98,
+      "proxy_validados": 68,
       "robo": "filmes",
-      "quando": "2026-12-30T09:30:34+00:00",
-      "duracao_min": 10.6
+      "quando": "2026-12-30T17:29:06+00:00",
+      "duracao_min": 9.9
     },
     "acumulado": {
-      "requisicoes": 2549,
-      "ok": 2302,
-      "429": 203,
+      "requisicoes": 2585,
+      "ok": 2336,
+      "429": 205,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 203,
+      "falhas_definitivas": 205,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 203,
-      "proxy_hit": 203,
+      "proxy_fallback": 205,
+      "proxy_hit": 205,
       "pausas_evitadas": 4537,
       "http_realizados": 125,
-      "playwright_skip": 621,
-      "proxmint_listas": 386,
+      "playwright_skip": 623,
+      "proxmint_listas": 391,
       "link_em_a_href": 24,
       "link_convertido_w2embed": 127,
       "multifilme_paginas": 13,
       "multifilme_arquivos": 0,
-      "proxy_validados": 4213
+      "proxy_validados": 4281
     }
   }
 }
