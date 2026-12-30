@@ -2693,55 +2693,113 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T23:23:38+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T23:23:38+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e0.html",
+      "temp_href": 5,
+      "ep_href": 0,
+      "temp_titulo": 5,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T23:23:38+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e13.html",
+      "temp_href": 5,
+      "ep_href": 13,
+      "temp_titulo": 6,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-30T23:23:38+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp6e01.html",
+      "temp_href": 6,
+      "ep_href": 1,
+      "temp_titulo": 6,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T23:27:29+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T23:37:31+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T23:39:49+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 105,
-      "ok": 81,
-      "429": 4,
+      "requisicoes": 93,
+      "ok": 86,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 4,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 4,
-      "proxy_hit": 1,
-      "proxmint_listas": 13,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 42,
+      "skip_perfeito": 105,
       "feed_hit": 0,
-      "http_necessario": 6,
-      "playwright_skip": 3,
+      "http_necessario": 8,
+      "playwright_skip": 7,
       "episodios_tp_encontrados": 94,
-      "proxy_validados": 192,
+      "proxy_validados": 59,
       "robo": "series",
-      "quando": "2026-12-30T23:06:04+00:00",
-      "duracao_min": 39.5
+      "quando": "2026-12-30T23:39:49+00:00",
+      "duracao_min": 32.4
     },
     "acumulado": {
-      "requisicoes": 5342,
-      "ok": 4978,
-      "429": 93,
+      "requisicoes": 5435,
+      "ok": 5064,
+      "429": 94,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 91,
+      "falhas_definitivas": 92,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 91,
+      "proxy_fallback": 92,
       "proxy_hit": 51,
-      "proxmint_listas": 256,
+      "proxmint_listas": 260,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 3058,
+      "skip_perfeito": 3163,
       "feed_hit": 0,
-      "http_necessario": 163,
-      "playwright_skip": 114,
-      "episodios_tp_encontrados": 2947,
-      "proxy_validados": 3792
+      "http_necessario": 171,
+      "playwright_skip": 121,
+      "episodios_tp_encontrados": 3041,
+      "proxy_validados": 3851
     }
   }
 }
