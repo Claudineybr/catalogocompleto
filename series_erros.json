@@ -2461,55 +2461,181 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T22:01:18+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T22:01:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e0.html",
+      "temp_href": 5,
+      "ep_href": 0,
+      "temp_titulo": 5,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T22:01:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e13.html",
+      "temp_href": 5,
+      "ep_href": 13,
+      "temp_titulo": 6,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-30T22:01:18+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp6e01.html",
+      "temp_href": 6,
+      "ep_href": 1,
+      "temp_titulo": 6,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T22:02:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:04:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html"
+    },
+    {
+      "quando": "2026-12-30T22:04:06+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T22:10:24+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T22:18:54+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:21:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e05.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:21:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:22:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:22:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:23:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:24:10+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T22:25:21+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 131,
-      "ok": 110,
-      "429": 6,
+      "requisicoes": 115,
+      "ok": 94,
+      "429": 8,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 8,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 6,
-      "proxy_hit": 4,
-      "proxmint_listas": 15,
+      "proxy_fallback": 8,
+      "proxy_hit": 6,
+      "proxmint_listas": 14,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 31,
+      "skip_perfeito": 65,
       "feed_hit": 0,
       "http_necessario": 17,
       "playwright_skip": 15,
-      "episodios_tp_encontrados": 101,
-      "proxy_validados": 167,
+      "episodios_tp_encontrados": 98,
+      "proxy_validados": 126,
       "robo": "series",
-      "quando": "2026-12-30T21:43:48+00:00",
-      "duracao_min": 47.0
+      "quando": "2026-12-30T22:25:21+00:00",
+      "duracao_min": 40.3
     },
     "acumulado": {
-      "requisicoes": 5122,
-      "ok": 4803,
-      "429": 81,
+      "requisicoes": 5237,
+      "ok": 4897,
+      "429": 89,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 79,
+      "falhas_definitivas": 87,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 79,
-      "proxy_hit": 44,
-      "proxmint_listas": 229,
+      "proxy_fallback": 87,
+      "proxy_hit": 50,
+      "proxmint_listas": 243,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2951,
+      "skip_perfeito": 3016,
       "feed_hit": 0,
-      "http_necessario": 140,
-      "playwright_skip": 96,
-      "episodios_tp_encontrados": 2755,
-      "proxy_validados": 3474
+      "http_necessario": 157,
+      "playwright_skip": 111,
+      "episodios_tp_encontrados": 2853,
+      "proxy_validados": 3600
     }
   }
 }
