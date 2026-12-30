@@ -1089,55 +1089,132 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
+      "temp_titulo": 1,
+      "temp_pagina": 2,
+      "ep": 4
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
+      "href_anterior": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_3.html",
+      "temp": 1,
+      "ep": 4
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "titulo_temporada_vence",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_6.html",
+      "temp_titulo": 2,
+      "temp_pagina": 1,
+      "ep": 5
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "episodio_duplicado",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "href": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_9.html",
+      "href_anterior": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_6.html",
+      "temp": 2,
+      "ep": 5
+    },
+    {
+      "quando": "2026-12-30T09:23:53+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
+      "slug": "percy_jackson_e_os_olimpianos",
+      "problemas": [
+        "T2: faltam episódios [4]"
+      ],
+      "encontrado": {
+        "T1": 8,
+        "T2": 4
+      }
+    },
+    {
+      "quando": "2026-12-30T09:41:39+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T09:41:54+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T09:43:42+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 91,
-      "ok": 83,
+      "requisicoes": 84,
+      "ok": 78,
       "429": 1,
       "5xx": 0,
       "retries": 0,
       "falhas_definitivas": 1,
       "html_invalido": 0,
-      "serie_inconsistente": 0,
+      "serie_inconsistente": 1,
       "conflitos": 0,
       "proxy_fallback": 1,
       "proxy_hit": 0,
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 37,
+      "skip_perfeito": 12,
       "feed_hit": 0,
       "http_necessario": 1,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 37,
-      "proxy_validados": 102,
+      "episodios_tp_encontrados": 0,
+      "proxy_validados": 106,
       "robo": "series",
-      "quando": "2026-12-30T09:11:51+00:00",
-      "duracao_min": 32.7
+      "quando": "2026-12-30T09:43:42+00:00",
+      "duracao_min": 30.6
     },
     "acumulado": {
-      "requisicoes": 3142,
-      "ok": 3074,
-      "429": 20,
+      "requisicoes": 3226,
+      "ok": 3152,
+      "429": 21,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 20,
+      "falhas_definitivas": 21,
       "html_invalido": 0,
-      "serie_inconsistente": 2,
+      "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 20,
+      "proxy_fallback": 21,
       "proxy_hit": 12,
-      "proxmint_listas": 71,
+      "proxmint_listas": 75,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2048,
+      "skip_perfeito": 2060,
       "feed_hit": 0,
-      "http_necessario": 35,
+      "http_necessario": 36,
       "playwright_skip": 19,
       "episodios_tp_encontrados": 2012,
-      "proxy_validados": 1508
+      "proxy_validados": 1614
     }
   }
 }
