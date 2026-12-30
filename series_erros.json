@@ -431,22 +431,43 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T00:33:47+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T00:34:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T00:35:39+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 75,
-      "ok": 67,
-      "429": 2,
+      "requisicoes": 72,
+      "ok": 66,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 8,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -454,32 +475,32 @@
       "http_necessario": 1,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 165,
+      "proxy_validados": 79,
       "robo": "series",
-      "quando": "2026-12-30T00:07:00+00:00",
-      "duracao_min": 28.8
+      "quando": "2026-12-30T00:35:39+00:00",
+      "duracao_min": 27.4
     },
     "acumulado": {
-      "requisicoes": 1708,
-      "ok": 1688,
-      "429": 6,
+      "requisicoes": 1780,
+      "ok": 1754,
+      "429": 7,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 6,
+      "falhas_definitivas": 7,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 6,
+      "proxy_fallback": 7,
       "proxy_hit": 4,
-      "proxmint_listas": 21,
+      "proxmint_listas": 25,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 744,
       "feed_hit": 0,
-      "http_necessario": 12,
+      "http_necessario": 13,
       "playwright_skip": 4,
       "episodios_tp_encontrados": 872,
-      "proxy_validados": 427
+      "proxy_validados": 506
     }
   }
 }
