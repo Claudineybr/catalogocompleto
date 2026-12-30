@@ -452,37 +452,43 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T01:02:39+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 72,
-      "ok": 66,
-      "429": 1,
+      "requisicoes": 68,
+      "ok": 68,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
+      "proxy_fallback": 0,
       "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
       "http_necessario": 1,
-      "playwright_skip": 0,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 79,
       "robo": "series",
-      "quando": "2026-12-30T00:35:39+00:00",
-      "duracao_min": 27.4
+      "quando": "2026-12-30T01:02:54+00:00",
+      "duracao_min": 25.9
     },
     "acumulado": {
-      "requisicoes": 1780,
-      "ok": 1754,
+      "requisicoes": 1848,
+      "ok": 1822,
       "429": 7,
       "5xx": 0,
       "retries": 0,
@@ -497,8 +503,8 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 744,
       "feed_hit": 0,
-      "http_necessario": 13,
-      "playwright_skip": 4,
+      "http_necessario": 14,
+      "playwright_skip": 5,
       "episodios_tp_encontrados": 872,
       "proxy_validados": 506
     }
