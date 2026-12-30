@@ -1850,55 +1850,127 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T17:38:03+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T17:38:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T17:40:22+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "serie": "https://www.vini7xgrave.site/2025/11/inix-diarios-de-uma-apoticaria-2023.html"
+    },
+    {
+      "quando": "2026-12-30T17:40:22+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/11/inix-diarios-de-uma-apoticaria-2023.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T17:41:58+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/11/arc-o-refugio-2024.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T17:42:28+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/11/arc-o-conto-da-princesa-kaguya-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T17:52:15+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T17:56:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/11/arc-rachavelocidade-sem-limite-2005.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T18:02:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/02/inix-this-is-us-tp5e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T18:03:46+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2026/02/inix-this-is-us-tp5e09.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 131,
-      "ok": 105,
-      "429": 9,
+      "requisicoes": 100,
+      "ok": 82,
+      "429": 5,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 9,
+      "falhas_definitivas": 5,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 9,
-      "proxy_hit": 7,
-      "proxmint_listas": 18,
+      "proxy_fallback": 5,
+      "proxy_hit": 3,
+      "proxmint_listas": 11,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 78,
+      "skip_perfeito": 32,
       "feed_hit": 0,
-      "http_necessario": 12,
-      "playwright_skip": 10,
-      "episodios_tp_encontrados": 70,
-      "proxy_validados": 169,
+      "http_necessario": 3,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 32,
+      "proxy_validados": 127,
       "robo": "series",
-      "quando": "2026-12-30T17:26:11+00:00",
-      "duracao_min": 47.2
+      "quando": "2026-12-30T18:03:47+00:00",
+      "duracao_min": 36.5
     },
     "acumulado": {
-      "requisicoes": 4428,
-      "ok": 4227,
-      "429": 47,
+      "requisicoes": 4528,
+      "ok": 4309,
+      "429": 52,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 45,
+      "falhas_definitivas": 50,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 45,
-      "proxy_hit": 20,
-      "proxmint_listas": 150,
+      "proxy_fallback": 50,
+      "proxy_hit": 23,
+      "proxmint_listas": 161,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2581,
+      "skip_perfeito": 2613,
       "feed_hit": 0,
-      "http_necessario": 71,
-      "playwright_skip": 37,
-      "episodios_tp_encontrados": 2330,
-      "proxy_validados": 2690
+      "http_necessario": 74,
+      "playwright_skip": 38,
+      "episodios_tp_encontrados": 2362,
+      "proxy_validados": 2817
     }
   }
 }
