@@ -1424,12 +1424,33 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T12:47:48+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T12:48:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T12:50:41+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 75,
-      "ok": 67,
+      "requisicoes": 74,
+      "ok": 66,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -1447,32 +1468,32 @@
       "http_necessario": 1,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 86,
+      "proxy_validados": 90,
       "robo": "series",
-      "quando": "2026-12-30T12:21:21+00:00",
-      "duracao_min": 28.5
+      "quando": "2026-12-30T12:50:41+00:00",
+      "duracao_min": 28.2
     },
     "acumulado": {
-      "requisicoes": 3637,
-      "ok": 3534,
-      "429": 27,
+      "requisicoes": 3711,
+      "ok": 3600,
+      "429": 28,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 25,
+      "falhas_definitivas": 26,
       "html_invalido": 0,
       "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 25,
+      "proxy_fallback": 26,
       "proxy_hit": 12,
-      "proxmint_listas": 91,
+      "proxmint_listas": 95,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 2269,
       "feed_hit": 0,
-      "http_necessario": 43,
+      "http_necessario": 44,
       "playwright_skip": 22,
       "episodios_tp_encontrados": 2073,
-      "proxy_validados": 1941
+      "proxy_validados": 2031
     }
   }
 }
