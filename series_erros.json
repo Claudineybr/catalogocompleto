@@ -1490,55 +1490,116 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T14:08:19+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T14:08:35+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T14:10:54+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "serie": "https://www.vini7xgrave.site/2025/12/inix-os-abandonados-2025.html"
+    },
+    {
+      "quando": "2026-12-30T14:10:54+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-os-abandonados-2025.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T14:12:45+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-it-bem-vindos-derry-2025.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-it-bem-vindos-derry-tp1e01_31.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 1,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T14:12:45+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-it-bem-vindos-derry-2025.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-it-bem-vindos-derry-tp1e07_14.html",
+      "temp_href": 1,
+      "ep_href": 7,
+      "temp_titulo": 1,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-30T14:21:26+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T14:23:57+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 72,
+      "requisicoes": 82,
       "ok": 66,
-      "429": 1,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
+      "proxy_fallback": 2,
       "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 14,
       "feed_hit": 0,
-      "http_necessario": 1,
+      "http_necessario": 2,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 53,
+      "episodios_tp_encontrados": 15,
+      "proxy_validados": 115,
       "robo": "series",
-      "quando": "2026-12-30T13:50:51+00:00",
-      "duracao_min": 27.8
+      "quando": "2026-12-30T14:23:57+00:00",
+      "duracao_min": 31.9
     },
     "acumulado": {
-      "requisicoes": 3865,
-      "ok": 3748,
-      "429": 29,
+      "requisicoes": 3947,
+      "ok": 3814,
+      "429": 31,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 27,
+      "falhas_definitivas": 29,
       "html_invalido": 0,
       "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 27,
+      "proxy_fallback": 29,
       "proxy_hit": 12,
-      "proxmint_listas": 99,
+      "proxmint_listas": 107,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2323,
+      "skip_perfeito": 2337,
       "feed_hit": 0,
-      "http_necessario": 49,
+      "http_necessario": 51,
       "playwright_skip": 25,
-      "episodios_tp_encontrados": 2128,
-      "proxy_validados": 2084
+      "episodios_tp_encontrados": 2143,
+      "proxy_validados": 2199
     }
   }
 }
