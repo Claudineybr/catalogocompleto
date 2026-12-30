@@ -480,37 +480,64 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T01:47:06+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T01:49:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T01:53:08+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T02:07:22+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 72,
-      "ok": 66,
-      "429": 1,
+      "requisicoes": 106,
+      "ok": 106,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
+      "proxy_fallback": 0,
       "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 112,
       "feed_hit": 0,
       "http_necessario": 1,
-      "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 96,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 112,
       "robo": "series",
-      "quando": "2026-12-30T01:31:27+00:00",
-      "duracao_min": 27.3
+      "quando": "2026-12-30T02:07:37+00:00",
+      "duracao_min": 34.2
     },
     "acumulado": {
-      "requisicoes": 1920,
-      "ok": 1888,
+      "requisicoes": 2026,
+      "ok": 1994,
       "429": 8,
       "5xx": 0,
       "retries": 0,
@@ -523,11 +550,11 @@
       "proxmint_listas": 29,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 744,
+      "skip_perfeito": 856,
       "feed_hit": 0,
-      "http_necessario": 15,
-      "playwright_skip": 5,
-      "episodios_tp_encontrados": 872,
+      "http_necessario": 16,
+      "playwright_skip": 6,
+      "episodios_tp_encontrados": 984,
       "proxy_validados": 602
     }
   }
