@@ -1222,11 +1222,39 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T11:05:44+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T11:08:53+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T11:16:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T11:18:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 85,
+      "requisicoes": 84,
       "ok": 78,
       "429": 1,
       "5xx": 0,
@@ -1240,37 +1268,37 @@
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 38,
+      "skip_perfeito": 91,
       "feed_hit": 0,
       "http_necessario": 1,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 88,
+      "episodios_tp_encontrados": 43,
+      "proxy_validados": 68,
       "robo": "series",
-      "quando": "2026-12-30T10:47:27+00:00",
-      "duracao_min": 30.7
+      "quando": "2026-12-30T11:18:31+00:00",
+      "duracao_min": 30.0
     },
     "acumulado": {
-      "requisicoes": 3395,
-      "ok": 3308,
-      "429": 23,
+      "requisicoes": 3479,
+      "ok": 3386,
+      "429": 24,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 23,
+      "falhas_definitivas": 24,
       "html_invalido": 0,
       "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 23,
+      "proxy_fallback": 24,
       "proxy_hit": 12,
-      "proxmint_listas": 83,
+      "proxmint_listas": 87,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2150,
+      "skip_perfeito": 2241,
       "feed_hit": 0,
-      "http_necessario": 38,
+      "http_necessario": 39,
       "playwright_skip": 19,
-      "episodios_tp_encontrados": 2012,
-      "proxy_validados": 1787
+      "episodios_tp_encontrados": 2055,
+      "proxy_validados": 1855
     }
   }
 }
