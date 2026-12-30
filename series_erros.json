@@ -654,55 +654,94 @@
       "url": "https://vini7xgseries2.blogspot.com",
       "posts": 2443,
       "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:10:11+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:14:35+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:16:52+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/02/inix-todo-mundo-me-ama-2024.html",
+      "href": "https://vini7xgseries2.blogspot.com/2026/02/inix-todo-mundo-me-ama-tp1e19_26.html",
+      "temp_href": 1,
+      "ep_href": 19,
+      "temp_titulo": 1,
+      "ep_titulo": 20
+    },
+    {
+      "quando": "2026-12-30T05:22:57+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T05:23:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2026/03/inix-armazem-13-tp4ep20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 107,
-      "ok": 105,
-      "429": 2,
+      "requisicoes": 97,
+      "ok": 96,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 8,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 303,
+      "skip_perfeito": 84,
       "feed_hit": 0,
       "http_necessario": 1,
       "playwright_skip": 1,
-      "episodios_tp_encontrados": 199,
-      "proxy_validados": 171,
+      "episodios_tp_encontrados": 84,
+      "proxy_validados": 94,
       "robo": "series",
-      "quando": "2026-12-30T04:49:49+00:00",
-      "duracao_min": 36.7
+      "quando": "2026-12-30T05:24:26+00:00",
+      "duracao_min": 33.6
     },
     "acumulado": {
-      "requisicoes": 2427,
-      "ok": 2391,
-      "429": 12,
+      "requisicoes": 2524,
+      "ok": 2487,
+      "429": 13,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 12,
+      "falhas_definitivas": 13,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 12,
-      "proxy_hit": 8,
-      "proxmint_listas": 45,
+      "proxy_fallback": 13,
+      "proxy_hit": 9,
+      "proxmint_listas": 49,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1367,
+      "skip_perfeito": 1451,
       "feed_hit": 0,
-      "http_necessario": 17,
-      "playwright_skip": 7,
-      "episodios_tp_encontrados": 1384,
-      "proxy_validados": 906
+      "http_necessario": 18,
+      "playwright_skip": 8,
+      "episodios_tp_encontrados": 1468,
+      "proxy_validados": 1000
     }
   }
 }
