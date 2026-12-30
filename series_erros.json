@@ -566,37 +566,60 @@
       "url": "https://vini7xgseries2.blogspot.com",
       "posts": 2443,
       "completo": true
+    },
+    {
+      "quando": "2026-12-30T04:00:06+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T04:08:41+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T04:08:41+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2026/01/inix-one-piece-serie-2023.html",
+      "href": "https://vini7xgseries2.blogspot.com/2026/03/inix-one-piece-serie-tp1e01.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 2,
+      "ep_titulo": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 51,
-      "ok": 50,
-      "429": 1,
+      "requisicoes": 62,
+      "ok": 62,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "proxmint_listas": 4,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 20,
+      "skip_perfeito": 22,
       "feed_hit": 0,
       "http_necessario": 0,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 20,
-      "proxy_validados": 61,
+      "episodios_tp_encontrados": 16,
       "robo": "series",
-      "quando": "2026-12-30T03:46:42+00:00",
-      "duracao_min": 22.3
+      "quando": "2026-12-30T04:12:00+00:00",
+      "duracao_min": 23.6
     },
     "acumulado": {
-      "requisicoes": 2258,
-      "ok": 2224,
+      "requisicoes": 2320,
+      "ok": 2286,
       "429": 10,
       "5xx": 0,
       "retries": 0,
@@ -609,11 +632,11 @@
       "proxmint_listas": 37,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1042,
+      "skip_perfeito": 1064,
       "feed_hit": 0,
       "http_necessario": 16,
       "playwright_skip": 6,
-      "episodios_tp_encontrados": 1169,
+      "episodios_tp_encontrados": 1185,
       "proxy_validados": 735
     }
   }
