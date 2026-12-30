@@ -1922,55 +1922,111 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2026/02/inix-this-is-us-tp5e09.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T18:16:00+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T18:16:15+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T18:18:55+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
+      "serie": "https://www.vini7xgrave.site/2025/11/inix-diarios-de-uma-apoticaria-2023.html"
+    },
+    {
+      "quando": "2026-12-30T18:18:55+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/11/inix-diarios-de-uma-apoticaria-2023.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T18:24:08+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/11/arc-woman-nem-todo-monstro-vive-na.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T18:40:04+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T18:40:20+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T18:43:34+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 100,
-      "ok": 82,
-      "429": 5,
+      "requisicoes": 102,
+      "ok": 79,
+      "429": 3,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 3,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 3,
-      "proxmint_listas": 11,
+      "proxy_fallback": 3,
+      "proxy_hit": 1,
+      "proxmint_listas": 12,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 32,
+      "skip_perfeito": 20,
       "feed_hit": 0,
-      "http_necessario": 3,
-      "playwright_skip": 1,
-      "episodios_tp_encontrados": 32,
-      "proxy_validados": 127,
+      "http_necessario": 2,
+      "playwright_skip": 0,
+      "episodios_tp_encontrados": 21,
+      "proxy_validados": 133,
       "robo": "series",
-      "quando": "2026-12-30T18:03:47+00:00",
-      "duracao_min": 36.5
+      "quando": "2026-12-30T18:43:34+00:00",
+      "duracao_min": 38.3
     },
     "acumulado": {
-      "requisicoes": 4528,
-      "ok": 4309,
-      "429": 52,
+      "requisicoes": 4630,
+      "ok": 4388,
+      "429": 55,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 50,
+      "falhas_definitivas": 53,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 50,
-      "proxy_hit": 23,
-      "proxmint_listas": 161,
+      "proxy_fallback": 53,
+      "proxy_hit": 24,
+      "proxmint_listas": 173,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2613,
+      "skip_perfeito": 2633,
       "feed_hit": 0,
-      "http_necessario": 74,
+      "http_necessario": 76,
       "playwright_skip": 38,
-      "episodios_tp_encontrados": 2362,
-      "proxy_validados": 2817
+      "episodios_tp_encontrados": 2383,
+      "proxy_validados": 2950
     }
   }
 }
