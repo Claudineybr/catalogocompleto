@@ -2344,55 +2344,172 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-tp01ep21.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T21:13:05+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T21:13:05+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e0.html",
+      "temp_href": 5,
+      "ep_href": 0,
+      "temp_titulo": 5,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T21:13:05+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e13.html",
+      "temp_href": 5,
+      "ep_href": 13,
+      "temp_titulo": 6,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-30T21:13:05+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp6e01.html",
+      "temp_href": 6,
+      "ep_href": 1,
+      "temp_titulo": 6,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2026-12-30T21:13:36+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:16:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html"
+    },
+    {
+      "quando": "2026-12-30T21:16:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T21:22:51+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T21:31:32+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:33:38+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:34:08+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:35:12+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/11/inix-marvel-punho-de-ferro-tp2e06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:40:07+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T21:41:30+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T21:43:48+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 112,
-      "ok": 90,
-      "429": 9,
+      "requisicoes": 131,
+      "ok": 110,
+      "429": 6,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 9,
+      "falhas_definitivas": 6,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 9,
-      "proxy_hit": 7,
-      "proxmint_listas": 18,
+      "proxy_fallback": 6,
+      "proxy_hit": 4,
+      "proxmint_listas": 15,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 36,
+      "skip_perfeito": 31,
       "feed_hit": 0,
-      "http_necessario": 14,
-      "playwright_skip": 12,
-      "episodios_tp_encontrados": 106,
-      "proxy_validados": 166,
+      "http_necessario": 17,
+      "playwright_skip": 15,
+      "episodios_tp_encontrados": 101,
+      "proxy_validados": 167,
       "robo": "series",
-      "quando": "2026-12-30T20:55:32+00:00",
-      "duracao_min": 41.0
+      "quando": "2026-12-30T21:43:48+00:00",
+      "duracao_min": 47.0
     },
     "acumulado": {
-      "requisicoes": 4991,
-      "ok": 4693,
-      "429": 75,
+      "requisicoes": 5122,
+      "ok": 4803,
+      "429": 81,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 73,
+      "falhas_definitivas": 79,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 73,
-      "proxy_hit": 40,
-      "proxmint_listas": 214,
+      "proxy_fallback": 79,
+      "proxy_hit": 44,
+      "proxmint_listas": 229,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2920,
+      "skip_perfeito": 2951,
       "feed_hit": 0,
-      "http_necessario": 123,
-      "playwright_skip": 81,
-      "episodios_tp_encontrados": 2654,
-      "proxy_validados": 3307
+      "http_necessario": 140,
+      "playwright_skip": 96,
+      "episodios_tp_encontrados": 2755,
+      "proxy_validados": 3474
     }
   }
 }
