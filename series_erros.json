@@ -544,37 +544,43 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T03:22:09+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 63,
-      "ok": 62,
-      "429": 1,
+      "requisicoes": 66,
+      "ok": 66,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 1,
-      "proxmint_listas": 4,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 124,
+      "skip_perfeito": 7,
       "feed_hit": 0,
       "http_necessario": 0,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 123,
-      "proxy_validados": 72,
+      "episodios_tp_encontrados": 7,
       "robo": "series",
-      "quando": "2026-12-30T02:56:29+00:00",
-      "duracao_min": 24.8
+      "quando": "2026-12-30T03:23:11+00:00",
+      "duracao_min": 25.1
     },
     "acumulado": {
-      "requisicoes": 2141,
-      "ok": 2108,
+      "requisicoes": 2207,
+      "ok": 2174,
       "429": 9,
       "5xx": 0,
       "retries": 0,
@@ -587,11 +593,11 @@
       "proxmint_listas": 33,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 1015,
+      "skip_perfeito": 1022,
       "feed_hit": 0,
       "http_necessario": 16,
       "playwright_skip": 6,
-      "episodios_tp_encontrados": 1142,
+      "episodios_tp_encontrados": 1149,
       "proxy_validados": 674
     }
   }
