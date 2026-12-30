@@ -1576,54 +1576,87 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T02:01:17+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-scooby-doo-e-o-monstro-do-lago.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T02:02:58+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/duologia-o-auto-da-compadecida.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T02:03:28+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-mudanca-de-habito-2-de-volta-ao.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T02:04:26+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2024/10/inix-minority-report-nova-lei.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 39,
-      "ok": 39,
-      "429": 0,
+      "requisicoes": 41,
+      "ok": 37,
+      "429": 4,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 4,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
+      "proxy_fallback": 4,
+      "proxy_hit": 4,
       "pausas_evitadas": 0,
       "http_realizados": 0,
-      "playwright_skip": 7,
-      "proxmint_listas": 0,
+      "playwright_skip": 5,
+      "proxmint_listas": 7,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
+      "proxy_validados": 81,
       "robo": "filmes",
-      "quando": "2026-12-29T21:09:15+00:00",
-      "duracao_min": 10.4
+      "quando": "2026-12-30T02:04:26+00:00",
+      "duracao_min": 11.3
     },
     "acumulado": {
-      "requisicoes": 2469,
-      "ok": 2229,
-      "429": 197,
+      "requisicoes": 2510,
+      "ok": 2266,
+      "429": 201,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 197,
+      "falhas_definitivas": 201,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 197,
-      "proxy_hit": 197,
+      "proxy_fallback": 201,
+      "proxy_hit": 201,
       "pausas_evitadas": 4537,
       "http_realizados": 125,
-      "playwright_skip": 612,
-      "proxmint_listas": 374,
+      "playwright_skip": 617,
+      "proxmint_listas": 381,
       "link_em_a_href": 24,
       "link_convertido_w2embed": 127,
       "multifilme_paginas": 13,
       "multifilme_arquivos": 0,
-      "proxy_validados": 4034
+      "proxy_validados": 4115
     }
   }
 }
