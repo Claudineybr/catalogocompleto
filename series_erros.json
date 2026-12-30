@@ -1445,37 +1445,60 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T13:10:09+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T13:13:43+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/11/inix-robin-hood-2025.html",
+      "href": "https://viniraveon.blogspot.com/2025/12/inix-robin-hood-tp1e05.html",
+      "temp_href": 1,
+      "ep_href": 5,
+      "temp_titulo": 1,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-30T13:21:15+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 74,
-      "ok": 66,
-      "429": 1,
+      "requisicoes": 82,
+      "ok": 82,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 0,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
+      "proxy_fallback": 0,
       "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 54,
       "feed_hit": 0,
-      "http_necessario": 1,
-      "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 90,
+      "http_necessario": 4,
+      "playwright_skip": 3,
+      "episodios_tp_encontrados": 55,
       "robo": "series",
-      "quando": "2026-12-30T12:50:41+00:00",
-      "duracao_min": 28.2
+      "quando": "2026-12-30T13:21:29+00:00",
+      "duracao_min": 29.3
     },
     "acumulado": {
-      "requisicoes": 3711,
-      "ok": 3600,
+      "requisicoes": 3793,
+      "ok": 3682,
       "429": 28,
       "5xx": 0,
       "retries": 2,
@@ -1488,11 +1511,11 @@
       "proxmint_listas": 95,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2269,
+      "skip_perfeito": 2323,
       "feed_hit": 0,
-      "http_necessario": 44,
-      "playwright_skip": 22,
-      "episodios_tp_encontrados": 2073,
+      "http_necessario": 48,
+      "playwright_skip": 25,
+      "episodios_tp_encontrados": 2128,
       "proxy_validados": 2031
     }
   }
