@@ -1551,12 +1551,60 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-30T14:41:28+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T14:41:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T14:43:43+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/12/inix-os-abandonados-tp1e07.html",
+      "serie": "https://www.vini7xgrave.site/2025/12/inix-os-abandonados-2025.html"
+    },
+    {
+      "quando": "2026-12-30T14:43:43+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/12/inix-os-abandonados-2025.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-30T14:50:21+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-30T14:57:18+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-30T14:59:09+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 82,
-      "ok": 66,
+      "requisicoes": 91,
+      "ok": 78,
       "429": 2,
       "5xx": 0,
       "retries": 0,
@@ -1569,37 +1617,37 @@
       "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 14,
+      "skip_perfeito": 74,
       "feed_hit": 0,
       "http_necessario": 2,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 15,
-      "proxy_validados": 115,
+      "episodios_tp_encontrados": 62,
+      "proxy_validados": 105,
       "robo": "series",
-      "quando": "2026-12-30T14:23:57+00:00",
-      "duracao_min": 31.9
+      "quando": "2026-12-30T14:59:09+00:00",
+      "duracao_min": 34.0
     },
     "acumulado": {
-      "requisicoes": 3947,
-      "ok": 3814,
-      "429": 31,
+      "requisicoes": 4038,
+      "ok": 3892,
+      "429": 33,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 29,
+      "falhas_definitivas": 31,
       "html_invalido": 0,
       "serie_inconsistente": 3,
       "conflitos": 0,
-      "proxy_fallback": 29,
+      "proxy_fallback": 31,
       "proxy_hit": 12,
-      "proxmint_listas": 107,
+      "proxmint_listas": 115,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 2337,
+      "skip_perfeito": 2411,
       "feed_hit": 0,
-      "http_necessario": 51,
+      "http_necessario": 53,
       "playwright_skip": 25,
-      "episodios_tp_encontrados": 2143,
-      "proxy_validados": 2199
+      "episodios_tp_encontrados": 2205,
+      "proxy_validados": 2304
     }
   }
 }
