@@ -2994,12 +2994,70 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T03:39:48+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T03:39:48+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-as-aventuras-de-tintim-1991.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-as-aventuras-de-tintim-tp2e0.html",
+      "temp_href": 2,
+      "ep_href": 0,
+      "temp_titulo": 2,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T03:39:48+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-as-aventuras-de-tintim-1991.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-as-aventuras-de-tintim-tp3e0.html",
+      "temp_href": 3,
+      "ep_href": 0,
+      "temp_titulo": 3,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T03:43:08+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-o-maskara-serie-animada-1995.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-o-maskara-serie-animada-tp1e0.html",
+      "temp_href": 1,
+      "ep_href": 0,
+      "temp_titulo": 1,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T03:47:45+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T03:51:02+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T03:53:09+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 93,
-      "ok": 87,
+      "requisicoes": 92,
+      "ok": 86,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -3012,37 +3070,37 @@
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 98,
+      "skip_perfeito": 93,
       "feed_hit": 0,
-      "http_necessario": 2,
-      "playwright_skip": 1,
-      "episodios_tp_encontrados": 86,
-      "proxy_validados": 63,
+      "http_necessario": 9,
+      "playwright_skip": 8,
+      "episodios_tp_encontrados": 93,
+      "proxy_validados": 81,
       "robo": "series",
-      "quando": "2026-12-31T03:18:38+00:00",
-      "duracao_min": 31.8
+      "quando": "2026-12-31T03:53:09+00:00",
+      "duracao_min": 33.4
     },
     "acumulado": {
-      "requisicoes": 6007,
-      "ok": 5588,
-      "429": 101,
+      "requisicoes": 6099,
+      "ok": 5674,
+      "429": 102,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 99,
+      "falhas_definitivas": 100,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 99,
+      "proxy_fallback": 100,
       "proxy_hit": 51,
-      "proxmint_listas": 288,
+      "proxmint_listas": 292,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 3382,
+      "skip_perfeito": 3475,
       "feed_hit": 0,
-      "http_necessario": 198,
-      "playwright_skip": 141,
-      "episodios_tp_encontrados": 3227,
-      "proxy_validados": 4339
+      "http_necessario": 207,
+      "playwright_skip": 149,
+      "episodios_tp_encontrados": 3320,
+      "proxy_validados": 4420
     }
   }
 }
