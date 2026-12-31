@@ -2949,12 +2949,57 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T03:01:52+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T03:06:41+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T03:16:03+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T03:16:03+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/10/inix-monstro-historia-de-ed-gein-2025.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-monstro-historia-de-ed-gein-tp1e0.html",
+      "temp_href": 1,
+      "ep_href": 0,
+      "temp_titulo": 1,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T03:16:50+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T03:18:38+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 55,
-      "ok": 46,
+      "requisicoes": 93,
+      "ok": 87,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -2967,37 +3012,37 @@
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 98,
       "feed_hit": 0,
       "http_necessario": 2,
       "playwright_skip": 1,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 70,
+      "episodios_tp_encontrados": 86,
+      "proxy_validados": 63,
       "robo": "series",
-      "quando": "2026-12-31T02:45:37+00:00",
-      "duracao_min": 23.0
+      "quando": "2026-12-31T03:18:38+00:00",
+      "duracao_min": 31.8
     },
     "acumulado": {
-      "requisicoes": 5914,
-      "ok": 5501,
-      "429": 100,
+      "requisicoes": 6007,
+      "ok": 5588,
+      "429": 101,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 98,
+      "falhas_definitivas": 99,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 98,
+      "proxy_fallback": 99,
       "proxy_hit": 51,
-      "proxmint_listas": 284,
+      "proxmint_listas": 288,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 3284,
+      "skip_perfeito": 3382,
       "feed_hit": 0,
-      "http_necessario": 196,
-      "playwright_skip": 140,
-      "episodios_tp_encontrados": 3141,
-      "proxy_validados": 4276
+      "http_necessario": 198,
+      "playwright_skip": 141,
+      "episodios_tp_encontrados": 3227,
+      "proxy_validados": 4339
     }
   }
 }
