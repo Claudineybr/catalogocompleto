@@ -2,35 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-30T07:36:07+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T07:36:53+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-30T08:03:29+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T08:04:05+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-30T08:06:17+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e17.html",
@@ -4299,55 +4270,83 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T11:41:51+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T11:47:44+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T11:48:20+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T11:52:05+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 116,
-      "ok": 99,
-      "429": 5,
+      "requisicoes": 92,
+      "ok": 79,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 4,
-      "proxmint_listas": 14,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 130,
+      "skip_perfeito": 11,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 2,
-      "episodios_tp_encontrados": 133,
-      "proxy_validados": 297,
+      "http_necessario": 2,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 11,
+      "proxy_validados": 61,
       "robo": "series",
-      "quando": "2026-12-31T11:18:11+00:00",
-      "duracao_min": 39.1
+      "quando": "2026-12-31T11:52:05+00:00",
+      "duracao_min": 32.7
     },
     "acumulado": {
-      "requisicoes": 7315,
-      "ok": 6718,
-      "429": 145,
+      "requisicoes": 7407,
+      "ok": 6797,
+      "429": 146,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 142,
+      "falhas_definitivas": 143,
       "html_invalido": 0,
       "serie_inconsistente": 13,
       "conflitos": 0,
-      "proxy_fallback": 142,
+      "proxy_fallback": 143,
       "proxy_hit": 75,
-      "proxmint_listas": 397,
+      "proxmint_listas": 401,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 6705,
+      "skip_perfeito": 6716,
       "feed_hit": 0,
-      "http_necessario": 359,
-      "playwright_skip": 237,
-      "episodios_tp_encontrados": 7142,
-      "proxy_validados": 6014
+      "http_necessario": 361,
+      "playwright_skip": 238,
+      "episodios_tp_encontrados": 7153,
+      "proxy_validados": 6075
     }
   }
 }
