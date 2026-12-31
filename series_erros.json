@@ -2928,12 +2928,33 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T02:42:32+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T02:43:10+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T02:45:37+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 92,
-      "ok": 86,
+      "requisicoes": 55,
+      "ok": 46,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -2948,35 +2969,35 @@
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 8,
+      "http_necessario": 2,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 64,
+      "proxy_validados": 70,
       "robo": "series",
-      "quando": "2026-12-31T02:21:21+00:00",
-      "duracao_min": 33.5
+      "quando": "2026-12-31T02:45:37+00:00",
+      "duracao_min": 23.0
     },
     "acumulado": {
-      "requisicoes": 5859,
-      "ok": 5455,
-      "429": 99,
+      "requisicoes": 5914,
+      "ok": 5501,
+      "429": 100,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 97,
+      "falhas_definitivas": 98,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 97,
+      "proxy_fallback": 98,
       "proxy_hit": 51,
-      "proxmint_listas": 280,
+      "proxmint_listas": 284,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 3284,
       "feed_hit": 0,
-      "http_necessario": 194,
-      "playwright_skip": 139,
+      "http_necessario": 196,
+      "playwright_skip": 140,
       "episodios_tp_encontrados": 3141,
-      "proxy_validados": 4206
+      "proxy_validados": 4276
     }
   }
 }
