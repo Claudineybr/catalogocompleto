@@ -2796,12 +2796,40 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T00:40:23+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T00:46:07+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T00:46:47+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T00:48:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/11/inix-tp02e22.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 104,
-      "ok": 98,
+      "requisicoes": 85,
+      "ok": 79,
       "429": 1,
       "5xx": 0,
       "retries": 0,
@@ -2814,37 +2842,37 @@
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 46,
+      "skip_perfeito": 8,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
-      "episodios_tp_encontrados": 26,
+      "http_necessario": 2,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 8,
       "proxy_validados": 87,
       "robo": "series",
-      "quando": "2026-12-31T00:16:46+00:00",
-      "duracao_min": 35.4
+      "quando": "2026-12-31T00:48:31+00:00",
+      "duracao_min": 30.5
     },
     "acumulado": {
-      "requisicoes": 5539,
-      "ok": 5162,
-      "429": 95,
+      "requisicoes": 5624,
+      "ok": 5241,
+      "429": 96,
       "5xx": 0,
       "retries": 2,
-      "falhas_definitivas": 93,
+      "falhas_definitivas": 94,
       "html_invalido": 0,
       "serie_inconsistente": 4,
       "conflitos": 0,
-      "proxy_fallback": 93,
+      "proxy_fallback": 94,
       "proxy_hit": 51,
-      "proxmint_listas": 264,
+      "proxmint_listas": 268,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 3209,
+      "skip_perfeito": 3217,
       "feed_hit": 0,
-      "http_necessario": 175,
-      "playwright_skip": 124,
-      "episodios_tp_encontrados": 3067,
-      "proxy_validados": 3938
+      "http_necessario": 177,
+      "playwright_skip": 125,
+      "episodios_tp_encontrados": 3075,
+      "proxy_validados": 4025
     }
   }
 }
