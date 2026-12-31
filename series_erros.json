@@ -2,196 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-29T21:13:06+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniseries3.blogspot.com",
-      "posts": 1187,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T21:33:06+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T21:33:06+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
-      "href": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e07_0964997324.html",
-      "temp_href": 5,
-      "ep_href": 7,
-      "temp_titulo": 5,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2026-12-29T21:33:06+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
-      "href": "https://viniraveon.blogspot.com/2026/05/inix-big-bang-teoria-tp5e25.html",
-      "temp_href": 5,
-      "ep_href": 25,
-      "temp_titulo": 5,
-      "ep_titulo": 24
-    },
-    {
-      "quando": "2026-12-29T21:33:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-29T21:35:06+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "serie": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html"
-    },
-    {
-      "quando": "2026-12-29T21:35:06+00:00",
-      "tipo": "rate_limit",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
-      "seguidos": 1
-    },
-    {
-      "quando": "2026-12-29T22:01:10+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T22:01:10+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
-      "href": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e07_0964997324.html",
-      "temp_href": 5,
-      "ep_href": 7,
-      "temp_titulo": 5,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2026-12-29T22:01:10+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-big-bang-teoria-2007.html",
-      "href": "https://viniraveon.blogspot.com/2026/05/inix-big-bang-teoria-tp5e25.html",
-      "temp_href": 5,
-      "ep_href": 25,
-      "temp_titulo": 5,
-      "ep_titulo": 24
-    },
-    {
-      "quando": "2026-12-29T22:27:47+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T22:59:15+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T23:05:58+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T23:05:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e11_23.html",
-      "temp_href": 4,
-      "ep_href": 11,
-      "temp_titulo": 1,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-29T23:05:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e12_23.html",
-      "temp_href": 4,
-      "ep_href": 12,
-      "temp_titulo": 1,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-29T23:05:58+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-boys.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e13_23.html",
-      "temp_href": 4,
-      "ep_href": 13,
-      "temp_titulo": 1,
-      "ep_titulo": 3
-    },
-    {
-      "quando": "2026-12-29T23:07:58+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniseries3.blogspot.com",
-      "posts": 1187,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T23:36:47+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-29T23:46:45+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2026/04/inix-consequencia-2026.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T00:05:02+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T00:05:17+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T00:07:00+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-30T00:33:47+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T00:34:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-30T00:35:39+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2026/04/inix-big-bang-teoria-tp5e01.html",
@@ -4176,55 +3986,284 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/10/arc-act-tp01ep07.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T08:40:43+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T08:40:43+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e08.html",
+      "temp_href": 1,
+      "ep_href": 8,
+      "temp_titulo": 1,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-31T08:40:43+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp2e05.html",
+      "temp_href": 2,
+      "ep_href": 5,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp3e0.html",
+      "temp_href": 3,
+      "ep_href": 0,
+      "temp_titulo": 3,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp4e0.html",
+      "temp_href": 4,
+      "ep_href": 0,
+      "temp_titulo": 4,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp11e5_5.html",
+      "temp_href": 11,
+      "ep_href": 5,
+      "temp_titulo": 11,
+      "ep_titulo": 15
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e21.html",
+      "temp_href": 12,
+      "ep_href": 21,
+      "temp_titulo": 12,
+      "ep_titulo": 20
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://viniraveon.blogspot.com/2025/10/inix-naruto-shippuden-tp15e03.html",
+      "temp_href": 15,
+      "ep_href": 3,
+      "temp_titulo": 15,
+      "ep_titulo": 14
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "titulo_vs_cabecalho",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e6_6.html",
+      "temp_titulo": 12,
+      "ep_titulo": 6,
+      "temp_cab": 16,
+      "ep_texto": 6
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8.html",
+      "temp_href": 17,
+      "ep_href": 8,
+      "temp_titulo": 17,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e8_38.html",
+      "temp_href": 17,
+      "ep_href": 8,
+      "temp_titulo": 17,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp17e10_6.html",
+      "temp_href": 17,
+      "ep_href": 10,
+      "temp_titulo": 17,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e16_6.html",
+      "temp_href": 18,
+      "ep_href": 16,
+      "temp_titulo": 18,
+      "ep_titulo": 17
+    },
+    {
+      "quando": "2026-12-31T08:49:13+00:00",
+      "tipo": "serie_inconsistente",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "slug": "naruto_shippuden",
+      "problemas": [
+        "T17: faltam episódios [8]"
+      ],
+      "encontrado": {
+        "T1": 32,
+        "T2": 21,
+        "T3": 18,
+        "T4": 17,
+        "T5": 24,
+        "T6": 31,
+        "T7": 8,
+        "T8": 24,
+        "T9": 21,
+        "T10": 25,
+        "T11": 21,
+        "T12": 32,
+        "T13": 20,
+        "T14": 25,
+        "T15": 28,
+        "T16": 13,
+        "T17": 10,
+        "T18": 21
+      }
+    },
+    {
+      "quando": "2026-12-31T08:50:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e22.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T08:52:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e24.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T08:52:51+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T08:53:27+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp14e04.html",
+      "serie": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html"
+    },
+    {
+      "quando": "2026-12-31T08:53:27+00:00",
+      "tipo": "rate_limit",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
+      "seguidos": 1
+    },
+    {
+      "quando": "2026-12-31T08:56:03+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-tempo-de-recomecar-2001.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T09:04:25+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp2e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T09:07:25+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T09:08:47+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 119,
-      "ok": 101,
-      "429": 4,
+      "requisicoes": 109,
+      "ok": 89,
+      "429": 6,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 4,
+      "falhas_definitivas": 6,
       "html_invalido": 0,
       "serie_inconsistente": 1,
       "conflitos": 0,
-      "proxy_fallback": 4,
-      "proxy_hit": 2,
-      "proxmint_listas": 10,
+      "proxy_fallback": 6,
+      "proxy_hit": 4,
+      "proxmint_listas": 12,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 313,
+      "skip_perfeito": 319,
       "feed_hit": 0,
-      "http_necessario": 8,
-      "playwright_skip": 4,
-      "episodios_tp_encontrados": 408,
-      "proxy_validados": 164,
+      "http_necessario": 12,
+      "playwright_skip": 8,
+      "episodios_tp_encontrados": 414,
+      "proxy_validados": 102,
       "robo": "series",
-      "quando": "2026-12-31T08:28:45+00:00",
-      "duracao_min": 41.4
+      "quando": "2026-12-31T09:08:47+00:00",
+      "duracao_min": 38.8
     },
     "acumulado": {
-      "requisicoes": 6837,
-      "ok": 6300,
-      "429": 128,
+      "requisicoes": 6946,
+      "ok": 6389,
+      "429": 134,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 125,
+      "falhas_definitivas": 131,
       "html_invalido": 0,
-      "serie_inconsistente": 10,
+      "serie_inconsistente": 11,
       "conflitos": 0,
-      "proxy_fallback": 125,
-      "proxy_hit": 63,
-      "proxmint_listas": 356,
+      "proxy_fallback": 131,
+      "proxy_hit": 67,
+      "proxmint_listas": 368,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 5582,
+      "skip_perfeito": 5901,
       "feed_hit": 0,
-      "http_necessario": 275,
-      "playwright_skip": 191,
-      "episodios_tp_encontrados": 5792,
-      "proxy_validados": 5432
+      "http_necessario": 287,
+      "playwright_skip": 199,
+      "episodios_tp_encontrados": 6206,
+      "proxy_validados": 5534
     }
   }
 }
