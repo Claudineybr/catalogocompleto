@@ -2,40 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-30T21:13:05+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp5e13.html",
-      "temp_href": 5,
-      "ep_href": 13,
-      "temp_titulo": 6,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-30T21:13:05+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp6e01.html",
-      "temp_href": 6,
-      "ep_href": 1,
-      "temp_titulo": 6,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2026-12-30T21:13:36+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T21:16:31+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp3e01.html",
-      "serie": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html"
-    },
-    {
       "quando": "2026-12-30T21:16:31+00:00",
       "tipo": "rate_limit",
       "url": "https://www.vini7xgrave.site/2025/09/american-horror-story-sinopse-uma.html",
@@ -4403,55 +4369,83 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e13.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T19:11:00+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T19:14:20+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T19:16:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e14.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T19:18:40+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e14.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 104,
-      "ok": 96,
-      "429": 2,
+      "requisicoes": 93,
+      "ok": 84,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 1,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 5,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 40,
+      "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 18,
-      "playwright_skip": 17,
-      "episodios_tp_encontrados": 41,
-      "proxy_validados": 94,
+      "http_necessario": 6,
+      "playwright_skip": 5,
+      "episodios_tp_encontrados": 0,
+      "proxy_validados": 46,
       "robo": "series",
-      "quando": "2026-12-31T18:44:23+00:00",
-      "duracao_min": 36.7
+      "quando": "2026-12-31T19:18:40+00:00",
+      "duracao_min": 33.0
     },
     "acumulado": {
-      "requisicoes": 8546,
-      "ok": 7791,
-      "429": 207,
+      "requisicoes": 8639,
+      "ok": 7875,
+      "429": 208,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 204,
+      "falhas_definitivas": 205,
       "html_invalido": 0,
       "serie_inconsistente": 14,
       "conflitos": 0,
-      "proxy_fallback": 204,
+      "proxy_fallback": 205,
       "proxy_hit": 123,
-      "proxmint_listas": 537,
+      "proxmint_listas": 541,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7476,
       "feed_hit": 0,
-      "http_necessario": 536,
-      "playwright_skip": 317,
+      "http_necessario": 542,
+      "playwright_skip": 322,
       "episodios_tp_encontrados": 8314,
-      "proxy_validados": 8115
+      "proxy_validados": 8161
     }
   }
 }
