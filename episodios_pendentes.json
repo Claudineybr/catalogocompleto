@@ -1,19 +1,11 @@
 [
   {
-    "arquivo": "the_walking_dead_daryl_dixon_t03ep07.html",
-    "stem": "the_walking_dead_daryl_dixon_t03ep07",
-    "nome_json": "The Walking Dead: Daryl Dixon - T3E7 – O Último Horizonte - 🍿Clau",
-    "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
-    "capa": "https://image.tmdb.org/t/p/original/oZzeDMIsUkAnndE9IaP8U8eQSKp.jpg",
-    "tentativas": 5
-  },
-  {
     "arquivo": "bom_dia_veronica_t01ep07.html",
     "stem": "bom_dia_veronica_t01ep07",
     "nome_json": "Bom Dia Verônica. - T1E7 – Episódio 7 - 🍿Clau",
     "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep07.html",
     "capa": "https://image.tmdb.org/t/p/original/PLn7oAPyQa1zGlHhgU3ApUAyZj.jpg",
-    "tentativas": 4
+    "tentativas": 5
   },
   {
     "arquivo": "american_horror_story_t04ep01.html",
@@ -149,6 +141,14 @@
     "nome_json": "O Mundo Sombrio de Sabrina - T3E3 – Capítulo Vinte e Três: O Peso da Coroa - 🍿Clau",
     "url": "https://viniraveon.blogspot.com/2025/04/inix-tp3e03_29.html",
     "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8V73gV8v-Yn5ahYeYZczeIedW4BgW0oXkol3cJqlH9SOCfSpZ81mb9BkjQHcW8IPZyt6qpddFYwSFaE_PtJ98lwSho7SYcju2OMdMJfwLtc50CTMC5KBgkX-WwNP4EHGV6mCdQtbYiWEO2QspQt4iDCgrLPdB83XP1zZ4TLbAgiNFgVPfUWunZiihWiI/s320/fkyg2YDxBTUgc2ibGWQ5vTFxp29.jpg",
+    "tentativas": 1
+  },
+  {
+    "arquivo": "gatilho_t01ep03.html",
+    "stem": "gatilho_t01ep03",
+    "nome_json": "Gatilho - T1E3 – Episódio 3 - 🍿Clau",
+    "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+    "capa": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2F2DR1FUpywbypOeboD0wO9ShoiJ6xgBQ2LGg_k66sqZnP636EScszneLibiT8hmLCecZR4as632m34FjFyIT4dnKF0R2LTUTcFVjKaUSKxG9KRN3qEInJHLwRE7ODO441A-Kn1T0rcevUk2SZ1Txs7k7ICkeCoRJtJgFTxfxwBkHSD4ylIPPCBTBSPU/s400/Picsart_25-09-16_09-31-48-413.jpg",
     "tentativas": 1
   }
 ]
