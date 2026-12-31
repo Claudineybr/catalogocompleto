@@ -2,30 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T00:00:25+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-31T00:00:25+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/03/inix-o-dia-do-chacal-2024.html",
-      "href": "https://viniraveon.blogspot.com/2025/03/inix-tp1e08_30.html",
-      "temp_href": 1,
-      "ep_href": 8,
-      "temp_titulo": 1,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2026-12-31T00:09:15+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
       "quando": "2026-12-31T00:13:31+00:00",
       "tipo": "feed_dominio",
       "url": "https://marcosx7.blogspot.com",
@@ -4436,55 +4412,76 @@
       "tipo": "html_invalido",
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
       "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2026-12-31T22:32:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T22:33:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T22:34:54+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/09/inix-gatilho-tp1e03.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 98,
-      "ok": 96,
-      "429": 2,
+      "requisicoes": 72,
+      "ok": 66,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
-      "html_invalido": 1,
+      "falhas_definitivas": 1,
+      "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 5,
+      "proxy_fallback": 1,
+      "proxy_hit": 0,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 18,
-      "playwright_skip": 17,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 77,
+      "proxy_validados": 78,
       "robo": "series",
-      "quando": "2026-12-31T22:06:36+00:00",
-      "duracao_min": 36.7
+      "quando": "2026-12-31T22:34:54+00:00",
+      "duracao_min": 27.2
     },
     "acumulado": {
-      "requisicoes": 9084,
-      "ok": 8286,
-      "429": 217,
+      "requisicoes": 9156,
+      "ok": 8352,
+      "429": 218,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 214,
+      "falhas_definitivas": 215,
       "html_invalido": 2,
       "serie_inconsistente": 15,
       "conflitos": 0,
-      "proxy_fallback": 214,
+      "proxy_fallback": 215,
       "proxy_hit": 128,
-      "proxmint_listas": 565,
+      "proxmint_listas": 569,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7538,
       "feed_hit": 0,
-      "http_necessario": 581,
+      "http_necessario": 582,
       "playwright_skip": 355,
       "episodios_tp_encontrados": 8377,
-      "proxy_validados": 8472
+      "proxy_validados": 8550
     }
   }
 }
