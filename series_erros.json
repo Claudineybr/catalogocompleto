@@ -2,111 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-30T08:51:12+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T09:08:47+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T09:09:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T09:11:51+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
-      "href": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
-      "temp_titulo": 1,
-      "temp_pagina": 2,
-      "ep": 4
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "episodio_duplicado",
-      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
-      "href": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_26.html",
-      "href_anterior": "https://marcosx7.blogspot.com/2025/12/inix-percy-jackson-e-os-olimpianos_3.html",
-      "temp": 1,
-      "ep": 4
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
-      "href": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_6.html",
-      "temp_titulo": 2,
-      "temp_pagina": 1,
-      "ep": 5
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "episodio_duplicado",
-      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
-      "href": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_9.html",
-      "href_anterior": "https://marcosx7.blogspot.com/2026/01/inix-percy-jackson-e-os-olimpianos_6.html",
-      "temp": 2,
-      "ep": 5
-    },
-    {
-      "quando": "2026-12-30T09:23:53+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/12/inix-percy-jackson-e-os-olimpianos-2023.html",
-      "slug": "percy_jackson_e_os_olimpianos",
-      "problemas": [
-        "T2: faltam episódios [4]"
-      ],
-      "encontrado": {
-        "T1": 8,
-        "T2": 4
-      }
-    },
-    {
-      "quando": "2026-12-30T09:41:39+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-30T09:41:54+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-30T09:43:42+00:00",
-      "tipo": "rate_limit",
-      "url": "https://viniraveon.blogspot.com/2026/02/inix-uma-familia-da-pesada-tp2e15.html",
-      "retentativa": true
-    },
-    {
       "quando": "2026-12-30T09:55:52+00:00",
       "tipo": "feed_dominio",
       "url": "https://marcosx7.blogspot.com",
@@ -4302,55 +4197,168 @@
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/09/inix-american-horror-story-tp4e01.html",
       "retentativa": true
+    },
+    {
+      "quando": "2026-12-31T12:35:43+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseries3.blogspot.com",
+      "posts": 1187,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp1e1.html",
+      "temp_href": 1,
+      "ep_href": 1,
+      "temp_titulo": 1,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp1e8.html",
+      "temp_href": 1,
+      "ep_href": 8,
+      "temp_titulo": 1,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp1e9.html",
+      "temp_href": 1,
+      "ep_href": 9,
+      "temp_titulo": 1,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp1e10.html",
+      "temp_href": 1,
+      "ep_href": 10,
+      "temp_titulo": 1,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e6_14.html",
+      "temp_href": 4,
+      "ep_href": 6,
+      "temp_titulo": 4,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2026-12-31T12:42:31+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://marcosx7.blogspot.com/2025/09/inix-filhos-da-anarquia-tp4e9_14.html",
+      "temp_href": 4,
+      "ep_href": 9,
+      "temp_titulo": 4,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2026-12-31T12:51:01+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2026-12-31T12:51:01+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-filhos-da-anarquia-2008.html",
+      "href": "https://viniraveon.blogspot.com/2025/09/inix-filhos-da-anarquia-tp5e06.html",
+      "temp_href": 5,
+      "ep_href": 6,
+      "temp_titulo": 5,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2026-12-31T12:52:46+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/09/inix-santa-maud-2020.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T12:59:07+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2026-12-31T13:00:56+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/10/inix-bom-dia-veronica-tp01ep08.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 87,
-      "ok": 81,
-      "429": 1,
+      "requisicoes": 102,
+      "ok": 93,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 1,
+      "falhas_definitivas": 2,
       "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 1,
-      "proxy_hit": 0,
-      "proxmint_listas": 4,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 88,
+      "skip_perfeito": 94,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
-      "episodios_tp_encontrados": 89,
-      "proxy_validados": 66,
+      "http_necessario": 7,
+      "playwright_skip": 5,
+      "episodios_tp_encontrados": 98,
+      "proxy_validados": 142,
       "robo": "series",
-      "quando": "2026-12-31T12:24:38+00:00",
-      "duracao_min": 31.1
+      "quando": "2026-12-31T13:00:56+00:00",
+      "duracao_min": 35.1
     },
     "acumulado": {
-      "requisicoes": 7494,
-      "ok": 6878,
-      "429": 147,
+      "requisicoes": 7596,
+      "ok": 6971,
+      "429": 149,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 144,
+      "falhas_definitivas": 146,
       "html_invalido": 0,
       "serie_inconsistente": 13,
       "conflitos": 0,
-      "proxy_fallback": 144,
-      "proxy_hit": 75,
-      "proxmint_listas": 405,
+      "proxy_fallback": 146,
+      "proxy_hit": 76,
+      "proxmint_listas": 413,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 6804,
+      "skip_perfeito": 6898,
       "feed_hit": 0,
-      "http_necessario": 365,
-      "playwright_skip": 241,
-      "episodios_tp_encontrados": 7242,
-      "proxy_validados": 6141
+      "http_necessario": 372,
+      "playwright_skip": 246,
+      "episodios_tp_encontrados": 7340,
+      "proxy_validados": 6283
     }
   }
 }
