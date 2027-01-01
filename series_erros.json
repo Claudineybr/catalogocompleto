@@ -2,27 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T02:42:32+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-31T02:43:10+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-31T02:45:37+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
-      "retentativa": true
-    },
-    {
       "quando": "2026-12-31T03:01:52+00:00",
       "tipo": "feed_dominio",
       "url": "https://viniseries3.blogspot.com",
@@ -4425,42 +4404,64 @@
       "tipo": "html_invalido",
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
       "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-01T02:08:24+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T02:08:24+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/06/inix-haikyu-2014.html",
+      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp2e16_25.html",
+      "temp_href": 2,
+      "ep_href": 16,
+      "temp_titulo": 2,
+      "ep_titulo": 17
+    },
+    {
+      "quando": "2027-01-01T02:11:03+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 39,
-      "ok": 37,
-      "429": 2,
+      "requisicoes": 51,
+      "ok": 51,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 0,
       "html_invalido": 1,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 2,
-      "proxmint_listas": 8,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 85,
       "feed_hit": 0,
       "http_necessario": 1,
       "playwright_skip": 0,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 170,
+      "episodios_tp_encontrados": 85,
       "robo": "series",
-      "quando": "2027-01-01T01:48:27+00:00",
-      "duracao_min": 19.8
+      "quando": "2027-01-01T02:11:03+00:00",
+      "duracao_min": 21.1
     },
     "acumulado": {
-      "requisicoes": 9654,
-      "ok": 8840,
+      "requisicoes": 9705,
+      "ok": 8891,
       "429": 222,
       "5xx": 0,
       "retries": 3,
       "falhas_definitivas": 219,
-      "html_invalido": 7,
+      "html_invalido": 8,
       "serie_inconsistente": 15,
       "conflitos": 0,
       "proxy_fallback": 219,
@@ -4468,11 +4469,11 @@
       "proxmint_listas": 585,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 7554,
+      "skip_perfeito": 7639,
       "feed_hit": 0,
-      "http_necessario": 624,
+      "http_necessario": 625,
       "playwright_skip": 391,
-      "episodios_tp_encontrados": 8393,
+      "episodios_tp_encontrados": 8478,
       "proxy_validados": 8929
     }
   }
