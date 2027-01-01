@@ -2,27 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T02:18:06+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-31T02:19:28+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-31T02:21:21+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/10/arc-walking-dead-daryl-tp03ep07_26.html",
-      "retentativa": true
-    },
-    {
       "quando": "2026-12-31T02:42:32+00:00",
       "tipo": "feed_dominio",
       "url": "https://marcosx7.blogspot.com",
@@ -4424,54 +4403,77 @@
       "tipo": "html_invalido",
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
       "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-01T01:38:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-voce-acredita-2015.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T01:46:41+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/08/inix-machete-2010.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T01:48:27+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 82,
-      "ok": 82,
-      "429": 0,
+      "requisicoes": 39,
+      "ok": 37,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 0,
+      "falhas_definitivas": 2,
       "html_invalido": 1,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 0,
-      "proxy_hit": 0,
-      "proxmint_listas": 0,
+      "proxy_fallback": 2,
+      "proxy_hit": 2,
+      "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 4,
-      "playwright_skip": 3,
+      "http_necessario": 1,
+      "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
+      "proxy_validados": 170,
       "robo": "series",
-      "quando": "2027-01-01T01:27:26+00:00",
-      "duracao_min": 29.8
+      "quando": "2027-01-01T01:48:27+00:00",
+      "duracao_min": 19.8
     },
     "acumulado": {
-      "requisicoes": 9615,
-      "ok": 8803,
-      "429": 220,
+      "requisicoes": 9654,
+      "ok": 8840,
+      "429": 222,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 217,
-      "html_invalido": 6,
+      "falhas_definitivas": 219,
+      "html_invalido": 7,
       "serie_inconsistente": 15,
       "conflitos": 0,
-      "proxy_fallback": 217,
-      "proxy_hit": 129,
-      "proxmint_listas": 577,
+      "proxy_fallback": 219,
+      "proxy_hit": 131,
+      "proxmint_listas": 585,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 7554,
       "feed_hit": 0,
-      "http_necessario": 623,
+      "http_necessario": 624,
       "playwright_skip": 391,
       "episodios_tp_encontrados": 8393,
-      "proxy_validados": 8759
+      "proxy_validados": 8929
     }
   }
 }
