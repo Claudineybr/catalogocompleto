@@ -2,44 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T01:15:25+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-31T01:17:39+00:00",
-      "tipo": "rate_limit",
-      "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep06.html",
-      "retentativa": true
-    },
-    {
-      "quando": "2026-12-31T01:34:19+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://vini7xgseries2.blogspot.com",
-      "posts": 2443,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-31T01:34:19+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/08/inix-dragon-ball-super-2015.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/08/inix-dragon-ball-super-tp1e05_31.html",
-      "temp_href": 1,
-      "ep_href": 5,
-      "temp_titulo": 1,
-      "ep_titulo": 6
-    },
-    {
-      "quando": "2026-12-31T01:42:48+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
       "quando": "2026-12-31T01:44:13+00:00",
       "tipo": "http_esgotado",
       "url": "https://marcosx7.blogspot.com/2025/11/inix-mushoku-tensei-tp02ep08.html",
@@ -4428,55 +4390,90 @@
       "tipo": "html_invalido",
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
       "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-01T00:40:11+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T00:44:26+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T00:51:42+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T00:53:06+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T00:54:48+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/09/inix-black-clover-tp1e20_13.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 91,
-      "ok": 89,
+      "requisicoes": 105,
+      "ok": 99,
       "429": 1,
       "5xx": 0,
       "retries": 0,
       "falhas_definitivas": 1,
-      "html_invalido": 1,
+      "html_invalido": 0,
       "serie_inconsistente": 0,
       "conflitos": 0,
       "proxy_fallback": 1,
-      "proxy_hit": 1,
+      "proxy_hit": 0,
       "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 16,
       "feed_hit": 0,
-      "http_necessario": 9,
-      "playwright_skip": 8,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 112,
+      "http_necessario": 4,
+      "playwright_skip": 3,
+      "episodios_tp_encontrados": 16,
+      "proxy_validados": 97,
       "robo": "series",
-      "quando": "2027-01-01T00:17:55+00:00",
-      "duracao_min": 33.0
+      "quando": "2027-01-01T00:54:48+00:00",
+      "duracao_min": 35.8
     },
     "acumulado": {
-      "requisicoes": 9428,
-      "ok": 8622,
-      "429": 219,
+      "requisicoes": 9533,
+      "ok": 8721,
+      "429": 220,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 216,
+      "falhas_definitivas": 217,
       "html_invalido": 5,
       "serie_inconsistente": 15,
       "conflitos": 0,
-      "proxy_fallback": 216,
+      "proxy_fallback": 217,
       "proxy_hit": 129,
-      "proxmint_listas": 573,
+      "proxmint_listas": 577,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 7538,
+      "skip_perfeito": 7554,
       "feed_hit": 0,
-      "http_necessario": 615,
-      "playwright_skip": 385,
-      "episodios_tp_encontrados": 8377,
-      "proxy_validados": 8662
+      "http_necessario": 619,
+      "playwright_skip": 388,
+      "episodios_tp_encontrados": 8393,
+      "proxy_validados": 8759
     }
   }
 }
