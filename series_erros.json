@@ -2,63 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T06:37:17+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp2e05.html",
-      "temp_href": 2,
-      "ep_href": 5,
-      "temp_titulo": 2,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2026-12-31T06:45:48+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2026-12-31T06:45:48+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp3e0.html",
-      "temp_href": 3,
-      "ep_href": 0,
-      "temp_titulo": 3,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-31T06:45:48+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp4e0.html",
-      "temp_href": 4,
-      "ep_href": 0,
-      "temp_titulo": 4,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2026-12-31T06:45:48+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp11e5_5.html",
-      "temp_href": 11,
-      "ep_href": 5,
-      "temp_titulo": 11,
-      "ep_titulo": 15
-    },
-    {
-      "quando": "2026-12-31T06:45:48+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp12e21.html",
-      "temp_href": 12,
-      "ep_href": 21,
-      "temp_titulo": 12,
-      "ep_titulo": 20
-    },
-    {
       "quando": "2026-12-31T06:45:48+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
@@ -4385,55 +4328,97 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T05:44:54+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T05:45:31+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/05/inix-o-doador-de-memorias-2014.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T05:47:33+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-01T05:56:17+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T05:56:32+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/06/inix-tp3e01_10.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T05:58:14+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniraveon.blogspot.com/2025/06/inix-tp3e01_10.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 111,
-      "ok": 105,
-      "429": 5,
+      "requisicoes": 88,
+      "ok": 81,
+      "429": 2,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 5,
+      "falhas_definitivas": 2,
       "html_invalido": 1,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 5,
-      "proxy_hit": 5,
-      "proxmint_listas": 14,
+      "proxy_fallback": 2,
+      "proxy_hit": 1,
+      "proxmint_listas": 8,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 15,
       "feed_hit": 0,
-      "http_necessario": 5,
-      "playwright_skip": 4,
+      "http_necessario": 3,
+      "playwright_skip": 1,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 309,
+      "proxy_validados": 169,
       "robo": "series",
-      "quando": "2027-01-01T05:22:35+00:00",
-      "duracao_min": 39.4
+      "quando": "2027-01-01T05:58:14+00:00",
+      "duracao_min": 32.2
     },
     "acumulado": {
-      "requisicoes": 10236,
-      "ok": 9395,
-      "429": 237,
+      "requisicoes": 10324,
+      "ok": 9476,
+      "429": 239,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 234,
-      "html_invalido": 13,
+      "falhas_definitivas": 236,
+      "html_invalido": 14,
       "serie_inconsistente": 16,
       "conflitos": 0,
-      "proxy_fallback": 234,
-      "proxy_hit": 144,
-      "proxmint_listas": 630,
+      "proxy_fallback": 236,
+      "proxy_hit": 145,
+      "proxmint_listas": 638,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 8197,
+      "skip_perfeito": 8212,
       "feed_hit": 0,
-      "http_necessario": 651,
-      "playwright_skip": 406,
+      "http_necessario": 654,
+      "playwright_skip": 407,
       "episodios_tp_encontrados": 8934,
-      "proxy_validados": 9624
+      "proxy_validados": 9793
     }
   }
 }
