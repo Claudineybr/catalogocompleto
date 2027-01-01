@@ -2,61 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2026-12-31T07:25:03+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "href": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e16_6.html",
-      "temp_href": 18,
-      "ep_href": 16,
-      "temp_titulo": 18,
-      "ep_titulo": 17
-    },
-    {
-      "quando": "2026-12-31T07:25:03+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/09/inix-naruto-shippuden-2007.html",
-      "slug": "naruto_shippuden",
-      "problemas": [
-        "T17: faltam episódios [8]"
-      ],
-      "encontrado": {
-        "T1": 32,
-        "T2": 21,
-        "T3": 18,
-        "T4": 17,
-        "T5": 24,
-        "T6": 31,
-        "T7": 8,
-        "T8": 24,
-        "T9": 21,
-        "T10": 25,
-        "T11": 21,
-        "T12": 32,
-        "T13": 20,
-        "T14": 25,
-        "T15": 28,
-        "T16": 13,
-        "T17": 10,
-        "T18": 21
-      }
-    },
-    {
-      "quando": "2026-12-31T07:25:18+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp1e30.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2026-12-31T07:27:41+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/09/inix-naruto-shippuden-tp5e22.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2026-12-31T07:30:45+00:00",
       "tipo": "http_esgotado",
       "url": "https://marcosx7.blogspot.com/2025/09/inix-naruto-shippuden-tp18e14.html",
@@ -4293,11 +4238,38 @@
       "tipo": "rate_limit",
       "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-01T09:13:20+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-01T09:16:27+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://marcosx7.blogspot.com",
+      "posts": 1653,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-01T09:16:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-01T09:18:31+00:00",
+      "tipo": "rate_limit",
+      "url": "https://marcosx7.blogspot.com/2025/06/arc-era-uma-vez-tp01ep22-2011.html7",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 53,
+      "requisicoes": 52,
       "ok": 46,
       "429": 1,
       "5xx": 0,
@@ -4316,32 +4288,32 @@
       "http_necessario": 2,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 71,
+      "proxy_validados": 98,
       "robo": "series",
-      "quando": "2027-01-01T08:54:55+00:00",
-      "duracao_min": 23.0
+      "quando": "2027-01-01T09:18:31+00:00",
+      "duracao_min": 22.4
     },
     "acumulado": {
-      "requisicoes": 10763,
-      "ok": 9884,
-      "429": 247,
+      "requisicoes": 10815,
+      "ok": 9930,
+      "429": 248,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 244,
-      "html_invalido": 20,
+      "falhas_definitivas": 245,
+      "html_invalido": 21,
       "serie_inconsistente": 16,
       "conflitos": 0,
-      "proxy_fallback": 244,
+      "proxy_fallback": 245,
       "proxy_hit": 149,
-      "proxmint_listas": 667,
+      "proxmint_listas": 671,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 8212,
       "feed_hit": 0,
-      "http_necessario": 673,
+      "http_necessario": 675,
       "playwright_skip": 416,
       "episodios_tp_encontrados": 8934,
-      "proxy_validados": 10225
+      "proxy_validados": 10323
     }
   }
 }
