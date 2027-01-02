@@ -2,53 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2027-01-01T16:24:02+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-supermaes-tp02ep12.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T16:24:33+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-supermaes-tp02ep13.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T16:25:03+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-supermaes-tp05ep10.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T16:25:44+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-supermaes-tp07ep08.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T16:26:15+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://marcosx7.blogspot.com/2025/04/arc-supermaes-tp07ep09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T16:36:16+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
       "quando": "2027-01-01T16:36:16+00:00",
       "tipo": "href_vs_titulo",
       "url": "https://www.vini7xgrave.site/2025/04/blog-post_25.html",
@@ -4085,55 +4038,95 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T06:13:47+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T06:14:31+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T06:18:53+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T06:19:09+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T06:20:38+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T06:29:28+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 166,
-      "ok": 135,
-      "429": 30,
+      "requisicoes": 91,
+      "ok": 89,
+      "429": 1,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 30,
+      "falhas_definitivas": 1,
       "html_invalido": 3,
-      "serie_inconsistente": 2,
+      "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 30,
-      "proxy_hit": 30,
-      "proxmint_listas": 45,
+      "proxy_fallback": 1,
+      "proxy_hit": 1,
+      "proxmint_listas": 4,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 41,
+      "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 45,
+      "http_necessario": 6,
       "playwright_skip": 3,
-      "episodios_tp_encontrados": 101,
-      "proxy_validados": 449,
+      "episodios_tp_encontrados": 0,
+      "proxy_validados": 81,
       "robo": "series",
-      "quando": "2027-01-02T05:55:35+00:00",
-      "duracao_min": 58.4
+      "quando": "2027-01-02T06:30:27+00:00",
+      "duracao_min": 33.8
     },
     "acumulado": {
-      "requisicoes": 14187,
-      "ok": 12780,
-      "429": 674,
+      "requisicoes": 14278,
+      "ok": 12869,
+      "429": 675,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 671,
-      "html_invalido": 62,
+      "falhas_definitivas": 672,
+      "html_invalido": 65,
       "serie_inconsistente": 28,
       "conflitos": 0,
-      "proxy_fallback": 671,
-      "proxy_hit": 568,
-      "proxmint_listas": 1379,
+      "proxy_fallback": 672,
+      "proxy_hit": 569,
+      "proxmint_listas": 1383,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 11105,
       "feed_hit": 4,
-      "http_necessario": 1258,
-      "playwright_skip": 621,
+      "http_necessario": 1264,
+      "playwright_skip": 624,
       "episodios_tp_encontrados": 11912,
-      "proxy_validados": 16996,
+      "proxy_validados": 17077,
       "temporadas_migradas": 1,
       "temporadas_removidas": 2
     }
