@@ -2,371 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2027-01-02T01:49:07+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e02_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:49:37+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e12_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:50:07+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e22_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:50:38+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:51:08+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:52:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e23_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:53:26+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e04_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:53:56+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e14_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:54:27+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e24_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:54:57+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e05_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:55:27+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e15_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:55:58+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e25_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:56:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e16_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:57:26+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e26_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:59:18+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e07_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T01:59:54+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e17_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:00:24+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e08_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:00:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e18_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:01:25+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e09_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:01:56+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e18_11.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:02:26+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e10_2.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:02:56+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e20.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:04:55+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-isolamento-mortal-2022.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:07:50+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-play-dead-nos-bastidores-da-morte.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:08:34+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-pequenos-invasores-2009.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:09:46+00:00",
-      "tipo": "html_invalido",
-      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
-      "detalhe": "sem <html>"
-    },
-    {
-      "quando": "2027-01-02T02:10:45+00:00",
-      "tipo": "html_invalido",
-      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
-      "detalhe": "sem <html>"
-    },
-    {
-      "quando": "2027-01-02T02:11:07+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:11:10+00:00",
-      "tipo": "html_invalido",
-      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
-      "detalhe": "truncado (sem </html>)"
-    },
-    {
-      "quando": "2027-01-02T02:11:37+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_6.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:22:20+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-um-match-surpresa-2021.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:24:28+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-os-flintstones-1994.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:26:56+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-nos-vemos-em-venus-2023.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13.html",
-      "temp_href": 1,
-      "ep_href": 13,
-      "temp_titulo": 2,
-      "ep_titulo": 22
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13.html",
-      "temp_titulo": 2,
-      "temp_pagina": 1,
-      "ep": 22
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "titulo_temporada_vence",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e23.html",
-      "temp_titulo": 1,
-      "temp_pagina": 2,
-      "ep": 23
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e19_1.html",
-      "temp_href": 1,
-      "ep_href": 19,
-      "temp_titulo": 1,
-      "ep_titulo": 20
-    },
-    {
-      "quando": "2027-01-02T02:37:39+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html",
-      "slug": "que_legal_scooby_doo",
-      "problemas": [
-        "T1: faltam episódios [13]",
-        "T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]"
-      ],
-      "encontrado": {
-        "T1": 25,
-        "T2": 1
-      }
-    },
-    {
-      "quando": "2027-01-02T02:37:54+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e01_65.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:39:38+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e11.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:40:08+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e21.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:41:06+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e12.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:41:36+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e22.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T02:42:07+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_57.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2027-01-02T02:43:04+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e23.html",
@@ -3997,42 +3632,435 @@
       "tipo": "html_invalido",
       "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
       "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseriesonline.blogspot.com",
+      "posts": 879,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e06_89.html",
+      "temp_href": 1,
+      "ep_href": 6,
+      "temp_titulo": 1,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e16_15.html",
+      "temp_href": 1,
+      "ep_href": 16,
+      "temp_titulo": 1,
+      "ep_titulo": 15
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp2e22_16.html",
+      "temp_href": 2,
+      "ep_href": 22,
+      "temp_titulo": 1,
+      "ep_titulo": 22
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e22_16.html",
+      "temp_href": 1,
+      "ep_href": 22,
+      "temp_titulo": 1,
+      "ep_titulo": 23
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp2e03_22.html",
+      "temp_href": 2,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp2e10_17.html",
+      "temp_href": 2,
+      "ep_href": 10,
+      "temp_titulo": 2,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e01_29.html",
+      "temp_href": 4,
+      "ep_href": 1,
+      "temp_titulo": 3,
+      "ep_titulo": 1
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e02_9.html",
+      "temp_href": 4,
+      "ep_href": 2,
+      "temp_titulo": 3,
+      "ep_titulo": 2
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e03_20.html",
+      "temp_href": 4,
+      "ep_href": 3,
+      "temp_titulo": 3,
+      "ep_titulo": 3
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e04_10.html",
+      "temp_href": 4,
+      "ep_href": 4,
+      "temp_titulo": 3,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e5.html",
+      "temp_href": 4,
+      "ep_href": 5,
+      "temp_titulo": 3,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e06_35.html",
+      "temp_href": 4,
+      "ep_href": 6,
+      "temp_titulo": 3,
+      "ep_titulo": 6
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e07_31.html",
+      "temp_href": 4,
+      "ep_href": 7,
+      "temp_titulo": 3,
+      "ep_titulo": 7
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e08_31.html",
+      "temp_href": 4,
+      "ep_href": 8,
+      "temp_titulo": 3,
+      "ep_titulo": 8
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e09_9.html",
+      "temp_href": 4,
+      "ep_href": 9,
+      "temp_titulo": 3,
+      "ep_titulo": 9
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e10_32.html",
+      "temp_href": 4,
+      "ep_href": 10,
+      "temp_titulo": 3,
+      "ep_titulo": 10
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e11_19.html",
+      "temp_href": 4,
+      "ep_href": 11,
+      "temp_titulo": 3,
+      "ep_titulo": 11
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-shingeki-no-kyojin-shingeki-no.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp4e12_19.html",
+      "temp_href": 4,
+      "ep_href": 12,
+      "temp_titulo": 3,
+      "ep_titulo": 12
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep01.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep01.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep02.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep02.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep03.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep03.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep04.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep04.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep05.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep05.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep07.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep07.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep08.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep08.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep09.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep09.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep10.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep10.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep11.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep11.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep12.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep12.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep13.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep13.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep14.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep14.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep15.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep15.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep16.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep16.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep17.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep17.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep18.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep18.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep19.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep19.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep21.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep21.html"
+    },
+    {
+      "quando": "2027-01-02T15:17:15+00:00",
+      "tipo": "temporada_migrada",
+      "url": "",
+      "slug": "shingeki_no_kyojin_attack_on_titan",
+      "de": "shingeki_no_kyojin_attack_on_titan_t04ep22.html",
+      "para": "shingeki_no_kyojin_attack_on_titan_t03ep22.html"
+    },
+    {
+      "quando": "2027-01-02T15:23:40+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-invencivel.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp2e03_15.html",
+      "temp_href": 2,
+      "ep_href": 3,
+      "temp_titulo": 2,
+      "ep_titulo": 4
+    },
+    {
+      "quando": "2027-01-02T15:23:40+00:00",
+      "tipo": "href_vs_titulo",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-invencivel.html",
+      "href": "https://viniseriesonline.blogspot.com/2025/03/inix-tp2e06_75.html",
+      "temp_href": 2,
+      "ep_href": 6,
+      "temp_titulo": 2,
+      "ep_titulo": 5
+    },
+    {
+      "quando": "2027-01-02T15:25:36+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T15:26:30+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T15:30:54+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T15:31:09+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 85,
-      "ok": 73,
-      "429": 12,
+      "requisicoes": 63,
+      "ok": 63,
+      "429": 0,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 12,
+      "falhas_definitivas": 0,
       "html_invalido": 3,
-      "serie_inconsistente": 1,
+      "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 12,
-      "proxy_hit": 12,
-      "proxmint_listas": 21,
+      "proxy_fallback": 0,
+      "proxy_hit": 0,
+      "proxmint_listas": 0,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 129,
       "feed_hit": 0,
-      "http_necessario": 16,
-      "playwright_skip": 1,
-      "episodios_tp_encontrados": 12,
-      "proxy_validados": 273,
+      "http_necessario": 7,
+      "playwright_skip": 2,
+      "episodios_tp_encontrados": 132,
+      "temporadas_migradas": 20,
+      "temporadas_removidas": 0,
       "robo": "series",
-      "quando": "2027-01-02T15:04:37+00:00",
-      "duracao_min": 34.4
+      "quando": "2027-01-02T15:31:31+00:00",
+      "duracao_min": 25.1
     },
     "acumulado": {
-      "requisicoes": 15589,
-      "ok": 13980,
+      "requisicoes": 15652,
+      "ok": 14043,
       "429": 844,
       "5xx": 0,
       "retries": 3,
       "falhas_definitivas": 841,
-      "html_invalido": 104,
+      "html_invalido": 107,
       "serie_inconsistente": 32,
       "conflitos": 0,
       "proxy_fallback": 841,
@@ -4040,13 +4068,13 @@
       "proxmint_listas": 1675,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 11382,
+      "skip_perfeito": 11511,
       "feed_hit": 4,
-      "http_necessario": 1493,
-      "playwright_skip": 639,
-      "episodios_tp_encontrados": 12364,
+      "http_necessario": 1500,
+      "playwright_skip": 641,
+      "episodios_tp_encontrados": 12496,
       "proxy_validados": 20424,
-      "temporadas_migradas": 1,
+      "temporadas_migradas": 21,
       "temporadas_removidas": 2
     }
   }
