@@ -1664,12 +1664,12 @@
       "multifilme_paginas": 0,
       "multifilme_arquivos": 0,
       "robo": "filmes",
-      "quando": "2027-01-02T09:46:09+00:00",
+      "quando": "2027-01-02T16:45:04+00:00",
       "duracao_min": 7.8
     },
     "acumulado": {
-      "requisicoes": 2905,
-      "ok": 2656,
+      "requisicoes": 2937,
+      "ok": 2688,
       "429": 205,
       "5xx": 0,
       "retries": 0,
