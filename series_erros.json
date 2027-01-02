@@ -2,107 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e01_5.html",
-      "temp_href": 4,
-      "ep_href": 1,
-      "temp_titulo": 4,
-      "ep_titulo": 5
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e02_5.html",
-      "temp_href": 4,
-      "ep_href": 2,
-      "temp_titulo": 4,
-      "ep_titulo": 6
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e03_5.html",
-      "temp_href": 4,
-      "ep_href": 3,
-      "temp_titulo": 4,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e04_5.html",
-      "temp_href": 4,
-      "ep_href": 4,
-      "temp_titulo": 4,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e05_5.html",
-      "temp_href": 4,
-      "ep_href": 5,
-      "temp_titulo": 5,
-      "ep_titulo": 1
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e06_5.html",
-      "temp_href": 4,
-      "ep_href": 6,
-      "temp_titulo": 5,
-      "ep_titulo": 2
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e07_5.html",
-      "temp_href": 4,
-      "ep_href": 7,
-      "temp_titulo": 5,
-      "ep_titulo": 3
-    },
-    {
-      "quando": "2027-01-01T03:10:23+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/06/inix-demon-slayer-kimetsu-no-yaiba-2019.html",
-      "href": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e08_5.html",
-      "temp_href": 4,
-      "ep_href": 8,
-      "temp_titulo": 5,
-      "ep_titulo": 4
-    },
-    {
-      "quando": "2027-01-01T03:11:08+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://vini7xgseries2.blogspot.com/2025/06/inix-tp4e07_5.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T03:17:56+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://marcosx7.blogspot.com",
-      "posts": 1653,
-      "completo": true
-    },
-    {
-      "quando": "2027-01-01T03:20:09+00:00",
-      "tipo": "html_invalido",
-      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
-      "detalhe": "sem <html>"
-    },
-    {
       "quando": "2027-01-01T03:20:53+00:00",
       "tipo": "http_esgotado",
       "url": "https://viniraveon.blogspot.com/2025/06/inix-tp4e02_10.html",
@@ -4085,12 +3984,92 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T00:38:04+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-jogo-de-sacrificio-2023.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T00:49:01+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniraveon.blogspot.com",
+      "posts": 4965,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T00:49:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-suzume-2022.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T00:53:37+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T00:54:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T00:55:22+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/04/inix-tp1e13.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T00:56:23+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T01:01:09+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T01:01:24+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T01:02:42+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T01:03:07+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_6.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 106,
-      "ok": 99,
+      "requisicoes": 100,
+      "ok": 93,
       "429": 6,
       "5xx": 0,
       "retries": 0,
@@ -4103,37 +4082,37 @@
       "proxmint_listas": 15,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 0,
+      "skip_perfeito": 8,
       "feed_hit": 0,
       "http_necessario": 7,
       "playwright_skip": 4,
-      "episodios_tp_encontrados": 0,
-      "proxy_validados": 179,
+      "episodios_tp_encontrados": 8,
+      "proxy_validados": 207,
       "robo": "series",
-      "quando": "2027-01-02T00:21:38+00:00",
+      "quando": "2027-01-02T01:03:08+00:00",
       "duracao_min": 38.0
     },
     "acumulado": {
-      "requisicoes": 13264,
-      "ok": 12072,
-      "429": 476,
+      "requisicoes": 13364,
+      "ok": 12165,
+      "429": 482,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 473,
-      "html_invalido": 47,
+      "falhas_definitivas": 479,
+      "html_invalido": 50,
       "serie_inconsistente": 23,
       "conflitos": 0,
-      "proxy_fallback": 473,
-      "proxy_hit": 370,
-      "proxmint_listas": 1082,
+      "proxy_fallback": 479,
+      "proxy_hit": 376,
+      "proxmint_listas": 1097,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
-      "skip_perfeito": 11009,
+      "skip_perfeito": 11017,
       "feed_hit": 4,
-      "http_necessario": 997,
-      "playwright_skip": 606,
-      "episodios_tp_encontrados": 11561,
-      "proxy_validados": 14492,
+      "http_necessario": 1004,
+      "playwright_skip": 610,
+      "episodios_tp_encontrados": 11569,
+      "proxy_validados": 14699,
       "temporadas_migradas": 1,
       "temporadas_removidas": 2
     }
