@@ -2,71 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2027-01-02T00:21:13+00:00",
-      "tipo": "html_invalido",
-      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
-      "detalhe": "truncado (sem </html>)"
-    },
-    {
-      "quando": "2027-01-02T00:21:36+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp1e03_6.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T00:38:04+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-jogo-de-sacrificio-2023.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T00:49:01+00:00",
-      "tipo": "feed_dominio",
-      "url": "https://viniraveon.blogspot.com",
-      "posts": 4965,
-      "completo": true
-    },
-    {
-      "quando": "2027-01-02T00:49:43+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-suzume-2022.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T00:53:37+00:00",
-      "tipo": "html_invalido",
-      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
-      "detalhe": "sem <html>"
-    },
-    {
-      "quando": "2027-01-02T00:54:24+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e06_23.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T00:55:22+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-tp1e13.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-02T00:56:23+00:00",
-      "tipo": "html_invalido",
-      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
-      "detalhe": "sem <html>"
-    },
-    {
       "quando": "2027-01-02T01:01:09+00:00",
       "tipo": "feed_dominio",
       "url": "https://vini7xgseries2.blogspot.com",
@@ -4023,22 +3958,84 @@
       "tipo": "rate_limit",
       "url": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_61.htmlhttps://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_20.html",
       "retentativa": true
+    },
+    {
+      "quando": "2027-01-02T13:11:39+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-hora-do-espanto-2-2013.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T13:20:45+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T13:21:37+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T13:25:58+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T13:26:13+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T13:27:33+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T13:29:26+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseriesonline.blogspot.com",
+      "posts": 879,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T13:29:42+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_61.htmlhttps://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_20.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T13:30:18+00:00",
+      "tipo": "rate_limit",
+      "url": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_61.htmlhttps://viniseriesonline.blogspot.com/2025/03/inix-tp1e14_20.html",
+      "retentativa": true
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 67,
-      "ok": 58,
-      "429": 2,
+      "requisicoes": 69,
+      "ok": 60,
+      "429": 3,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 2,
+      "falhas_definitivas": 3,
       "html_invalido": 3,
       "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 2,
-      "proxy_hit": 1,
-      "proxmint_listas": 5,
+      "proxy_fallback": 3,
+      "proxy_hit": 2,
+      "proxmint_listas": 9,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
@@ -4046,32 +4043,32 @@
       "http_necessario": 4,
       "playwright_skip": 0,
       "episodios_tp_encontrados": 0,
-      "proxy_validados": 71,
+      "proxy_validados": 159,
       "robo": "series",
-      "quando": "2027-01-02T13:01:16+00:00",
-      "duracao_min": 27.3
+      "quando": "2027-01-02T13:30:18+00:00",
+      "duracao_min": 27.9
     },
     "acumulado": {
-      "requisicoes": 15300,
-      "ok": 13729,
-      "429": 823,
+      "requisicoes": 15369,
+      "ok": 13789,
+      "429": 826,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 820,
-      "html_invalido": 92,
+      "falhas_definitivas": 823,
+      "html_invalido": 95,
       "serie_inconsistente": 31,
       "conflitos": 0,
-      "proxy_fallback": 820,
-      "proxy_hit": 716,
-      "proxmint_listas": 1627,
+      "proxy_fallback": 823,
+      "proxy_hit": 718,
+      "proxmint_listas": 1636,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 11382,
       "feed_hit": 4,
-      "http_necessario": 1465,
+      "http_necessario": 1469,
       "playwright_skip": 638,
       "episodios_tp_encontrados": 12352,
-      "proxy_validados": 19666,
+      "proxy_validados": 19825,
       "temporadas_migradas": 1,
       "temporadas_removidas": 2
     }
