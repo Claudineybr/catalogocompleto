@@ -313,3 +313,6 @@ https://www.vini7xgrave.site/2025/04/blog-post_6.html | link dizia T1E6, mas o t
 https://www.vini7xgrave.site/2025/04/blog-post.html | link dizia T1E19, mas o título do post diz T1E20 (usei o título) - link: https://viniraveon.blogspot.com/2025/04/inix-tp1e19_93.html
 https://www.vini7xgrave.site/2025/04/inix-phineas-e-ferb.html | link dizia T1E18, mas o título do post diz T1E19 (usei o título) - link: https://viniraveon.blogspot.com/2025/04/inix-tp1e18_11.html
 https://www.vini7xgrave.site/2025/04/inix-phineas-e-ferb.html | série inconsistente (phineas_e_ferb): T1: faltam episódios [1]
+https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html | link dizia T1E13, mas o título do post diz T2E22 (usei o título) - link: https://viniraveon.blogspot.com/2025/04/inix-tp1e13.html
+https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html | link dizia T1E19, mas o título do post diz T1E20 (usei o título) - link: https://viniraveon.blogspot.com/2025/04/inix-tp1e19_1.html
+https://www.vini7xgrave.site/2025/04/inix-que-legal-scooby-doo.html | série inconsistente (que_legal_scooby_doo): T1: faltam episódios [13]; T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
