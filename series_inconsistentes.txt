@@ -13,3 +13,4 @@ https://www.vini7xgrave.site/2025/04/inix-diarios-do-vampiro-2009.html  # diario
 https://www.vini7xgrave.site/2025/04/inix-por-que-eu-me-casei-2007.html  # por_que_eu_me_casei: T1: faltam episódios [1, 2, 3, 4, 5]
 https://www.vini7xgrave.site/2025/04/inix-stitches-o-retorno-do-palhaco.html  # stitches_o_retorno_do_palhaco_assassino: T2: faltam episódios [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
 https://www.vini7xgrave.site/2025/04/inix-black-mirror.html  # black_mirror: T6: faltam episódios [1, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+https://www.vini7xgrave.site/2025/04/inix-phineas-e-ferb.html  # phineas_e_ferb: T1: faltam episódios [1]
