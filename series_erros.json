@@ -2,98 +2,6 @@
   "contagem": {},
   "eventos": [
     {
-      "quando": "2027-01-01T20:18:26+00:00",
-      "tipo": "titulo_vs_cabecalho",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp1e13_64.html",
-      "temp_titulo": 1,
-      "ep_titulo": 13,
-      "temp_cab": 2,
-      "ep_texto": 13
-    },
-    {
-      "quando": "2027-01-01T20:18:26+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp4e06_46.html",
-      "temp_href": 4,
-      "ep_href": 6,
-      "temp_titulo": 4,
-      "ep_titulo": 23
-    },
-    {
-      "quando": "2027-01-01T20:18:26+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp5e06_97.html",
-      "temp_href": 5,
-      "ep_href": 6,
-      "temp_titulo": 5,
-      "ep_titulo": 7
-    },
-    {
-      "quando": "2027-01-01T20:18:26+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp4e08_26.html",
-      "temp_href": 4,
-      "ep_href": 8,
-      "temp_titulo": 5,
-      "ep_titulo": 8
-    },
-    {
-      "quando": "2027-01-01T20:18:26+00:00",
-      "tipo": "href_vs_titulo",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-prison-break-em-busca-da-verdade.html",
-      "href": "https://viniraveon.blogspot.com/2025/04/inix-tp4e09_52.html",
-      "temp_href": 4,
-      "ep_href": 9,
-      "temp_titulo": 5,
-      "ep_titulo": 9
-    },
-    {
-      "quando": "2027-01-01T20:19:11+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-por-que-eu-me-casei-2007.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T20:20:26+00:00",
-      "tipo": "serie_inconsistente",
-      "url": "https://www.vini7xgrave.site/2025/04/inix-por-que-eu-me-casei-2007.html",
-      "slug": "por_que_eu_me_casei",
-      "problemas": [
-        "T1: faltam episódios [1, 2, 3, 4, 5]"
-      ],
-      "encontrado": {
-        "T1": 1
-      }
-    },
-    {
-      "quando": "2027-01-01T20:22:00+00:00",
-      "tipo": "html_invalido",
-      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
-      "detalhe": "sem <html>"
-    },
-    {
-      "quando": "2027-01-01T20:22:27+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniseries3.blogspot.com/2025/04/inix-tp3e13.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
-      "quando": "2027-01-01T20:22:57+00:00",
-      "tipo": "http_esgotado",
-      "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
-      "status": 429,
-      "detalhe": "HTTP 429",
-      "tentativas": 1
-    },
-    {
       "quando": "2027-01-01T20:23:54+00:00",
       "tipo": "rate_limit",
       "url": "https://viniraveon.blogspot.com/2025/04/inix-tp2e12_14.html",
@@ -4068,55 +3976,127 @@
       "status": 429,
       "detalhe": "HTTP 429",
       "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T09:55:30+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-o-escorpiao-rei-2002.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T09:57:11+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-mumia-2017.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T10:00:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://www.vini7xgrave.site/2025/03/inix-combate-mortal-2-aniquilacao-1997.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T10:06:42+00:00",
+      "tipo": "html_invalido",
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYGlUrMdIW22gX2LqGAKdkY0z0WX1sEnLdi04zqT6e9zeFFPrydU3C6YubYR5bt8_qMZ_zAPxVPotuyOd-XJgN0c2CV2OLi0h3HIrolTar-api9IjHXWYjc-49TWoiqvg71XRHGS_KqVMn249OtA8j2Dy7lsrY6p8NlhuUBSkOhpHboHdhEpne34CABM8/s1000/bewg9Io7Af9If7xpMqlxtjomn7j.jpg",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T10:07:30+00:00",
+      "tipo": "html_invalido",
+      "url": "http://shd2.oneplayer.site/5yu456y45tge4rtfg4w3ertf34t43retg54y65uj65npw/SHD2/46896/1x2.mp4",
+      "detalhe": "sem <html>"
+    },
+    {
+      "quando": "2027-01-02T10:12:06+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://vini7xgseries2.blogspot.com",
+      "posts": 2443,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T10:12:21+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
+    },
+    {
+      "quando": "2027-01-02T10:13:36+00:00",
+      "tipo": "html_invalido",
+      "url": "https://vini7xgseries2.blogspot.com/2025/04/inix-tp4e09.html",
+      "detalhe": "truncado (sem </html>)"
+    },
+    {
+      "quando": "2027-01-02T10:15:27+00:00",
+      "tipo": "feed_dominio",
+      "url": "https://viniseriesonline.blogspot.com",
+      "posts": 879,
+      "completo": true
+    },
+    {
+      "quando": "2027-01-02T10:15:43+00:00",
+      "tipo": "http_esgotado",
+      "url": "https://viniseriesonline.blogspot.com/2025/03/inix-tp1e25_27.html",
+      "status": 429,
+      "detalhe": "HTTP 429",
+      "tentativas": 1
     }
   ],
   "metricas": {
     "ultima_run": {
-      "requisicoes": 201,
-      "ok": 151,
-      "429": 44,
+      "requisicoes": 68,
+      "ok": 62,
+      "429": 5,
       "5xx": 0,
       "retries": 0,
-      "falhas_definitivas": 44,
+      "falhas_definitivas": 5,
       "html_invalido": 3,
-      "serie_inconsistente": 1,
+      "serie_inconsistente": 0,
       "conflitos": 0,
-      "proxy_fallback": 44,
-      "proxy_hit": 44,
-      "proxmint_listas": 65,
+      "proxy_fallback": 5,
+      "proxy_hit": 5,
+      "proxmint_listas": 11,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 0,
       "feed_hit": 0,
-      "http_necessario": 58,
-      "playwright_skip": 3,
-      "episodios_tp_encontrados": 52,
-      "proxy_validados": 573,
+      "http_necessario": 4,
+      "playwright_skip": 1,
+      "episodios_tp_encontrados": 0,
+      "proxy_validados": 210,
       "robo": "series",
-      "quando": "2027-01-02T09:46:12+00:00",
-      "duracao_min": 71.0
+      "quando": "2027-01-02T10:15:44+00:00",
+      "duracao_min": 28.2
     },
     "acumulado": {
-      "requisicoes": 14811,
-      "ok": 13297,
-      "429": 774,
+      "requisicoes": 14879,
+      "ok": 13359,
+      "429": 779,
       "5xx": 0,
       "retries": 3,
-      "falhas_definitivas": 771,
-      "html_invalido": 74,
+      "falhas_definitivas": 776,
+      "html_invalido": 77,
       "serie_inconsistente": 31,
       "conflitos": 0,
-      "proxy_fallback": 771,
-      "proxy_hit": 668,
-      "proxmint_listas": 1539,
+      "proxy_fallback": 776,
+      "proxy_hit": 673,
+      "proxmint_listas": 1550,
       "link_em_a_href": 0,
       "link_convertido_w2embed": 0,
       "skip_perfeito": 11105,
       "feed_hit": 4,
-      "http_necessario": 1417,
-      "playwright_skip": 634,
+      "http_necessario": 1421,
+      "playwright_skip": 635,
       "episodios_tp_encontrados": 12048,
-      "proxy_validados": 18558,
+      "proxy_validados": 18768,
       "temporadas_migradas": 1,
       "temporadas_removidas": 2
     }
